@@ -1,0 +1,2 @@
+# Materias del plan 420 NO registradas (rechazadas por SIASE). Capturar a mano.
+fila	clave	materia	grupo	nivel

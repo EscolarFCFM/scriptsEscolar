@@ -1,0 +1,1076 @@
+2026-07-15 12:00:43	fila=12	estado=ERROR	Se detecto ventana de error de SIASE
+2026-07-15 12:09:18	fila=12	estado=SECCION_NO_ENCONTRADA	No se encontro una seccion en pantalla
+2026-07-15 12:12:47	fila=12	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo C01 con nivel 40
+2026-07-15 12:12:54	fila=13	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo C01 con nivel 40
+2026-07-15 12:13:02	fila=14	estado=OK	Materia ALGEBRA registrada con clave 178, grupo C01 con nivel 40
+2026-07-15 12:13:08	fila=15	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo C01 con nivel 30
+2026-07-15 12:13:15	fila=16	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo C01 con nivel 15
+2026-07-15 12:13:22	fila=17	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo C01 con nivel 15
+2026-07-15 12:13:26	fila=20	estado=ERROR	Se detecto ventana de error de SIASE
+2026-07-15 13:21:12	fila=20	estado=ERROR	Se detecto ventana de error de SIASE
+2026-07-15 13:29:36	fila=20	estado=ERROR	SIASE: no existe en grupos - materia 179 grupo L01 (omitida)
+2026-07-15 13:29:40	fila=21	estado=ERROR	SIASE: no existe en grupos - materia 178 grupo L01 (omitida)
+2026-07-15 13:29:44	fila=22	estado=ERROR	SIASE: no existe en grupos - materia 177 grupo L01 (omitida)
+2026-07-15 13:29:48	fila=23	estado=ERROR	SIASE: no existe en grupos - materia 180 grupo L01 (omitida)
+2026-07-15 13:29:52	fila=24	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo L01 (omitida)
+2026-07-15 13:29:55	fila=25	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo L01 (omitida)
+2026-07-15 13:30:03	fila=28	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo U01 con nivel 35
+2026-07-15 13:30:10	fila=29	estado=OK	Materia ALGEBRA registrada con clave 178, grupo U01 con nivel 35
+2026-07-15 13:30:16	fila=30	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo U01 con nivel 35
+2026-07-15 13:30:23	fila=31	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo U01 con nivel 35
+2026-07-15 13:30:30	fila=32	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo U01 con nivel 40
+2026-07-15 13:30:37	fila=33	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo U01 con nivel 40
+2026-07-15 13:30:44	fila=36	estado=OK	Materia ALGEBRA registrada con clave 178, grupo U02 con nivel 35
+2026-07-15 13:30:51	fila=37	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo U02 con nivel 35
+2026-07-15 13:30:58	fila=38	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo U02 con nivel 35
+2026-07-15 13:31:05	fila=39	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo U02 con nivel 35
+2026-07-15 13:31:11	fila=40	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo U02 con nivel 40
+2026-07-15 13:31:18	fila=41	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo U02 con nivel 15
+2026-07-15 13:31:25	fila=44	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo U03 con nivel 30
+2026-07-15 13:31:32	fila=45	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo U03 con nivel 35
+2026-07-15 13:31:39	fila=46	estado=OK	Materia ALGEBRA registrada con clave 178, grupo U03 con nivel 35
+2026-07-15 13:31:46	fila=47	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo U03 con nivel 40
+2026-07-15 13:31:53	fila=50	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X01 con nivel 45
+2026-07-15 13:32:00	fila=51	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X01 con nivel 45
+2026-07-15 13:32:07	fila=52	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X01 con nivel 45
+2026-07-15 13:32:09	fila=53	estado=ERROR	SIASE: no existe en grupos - materia 001 grupo X01 (omitida)
+2026-07-15 13:32:11	fila=54	estado=ERROR	SIASE: no existe en grupos - materia 180 grupo X01 (omitida)
+2026-07-15 13:32:14	fila=55	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X21 (omitida)
+2026-07-15 13:32:17	fila=56	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X21 (omitida)
+2026-07-15 13:32:19	fila=57	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X31 (omitida)
+2026-07-15 13:32:22	fila=58	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X31 (omitida)
+2026-07-15 13:32:25	fila=59	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X41 (omitida)
+2026-07-15 13:32:27	fila=60	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X41 (omitida)
+2026-07-15 13:32:30	fila=63	estado=ERROR	SIASE: no existe en grupos - materia 180 grupo X02 (omitida)
+2026-07-15 13:32:33	fila=64	estado=ERROR	SIASE: no existe en grupos - materia 177 grupo X02 (omitida)
+2026-07-15 13:32:35	fila=65	estado=ERROR	SIASE: no existe en grupos - materia 178 grupo X02 (omitida)
+2026-07-15 13:32:38	fila=66	estado=ERROR	SIASE: no existe en grupos - materia 001 grupo X02 (omitida)
+2026-07-15 13:32:41	fila=67	estado=ERROR	SIASE: no existe en grupos - materia 179 grupo X02 (omitida)
+2026-07-15 13:32:43	fila=68	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X22 (omitida)
+2026-07-15 13:32:46	fila=69	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X22 (omitida)
+2026-07-15 13:32:49	fila=70	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X32 (omitida)
+2026-07-15 13:32:51	fila=71	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X32 (omitida)
+2026-07-15 13:32:54	fila=72	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X42 (omitida)
+2026-07-15 13:32:56	fila=73	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X42 (omitida)
+2026-07-15 13:32:59	fila=76	estado=ERROR	SIASE: no existe en grupos - materia 179 grupo X03 (omitida)
+2026-07-15 13:33:02	fila=77	estado=ERROR	SIASE: no existe en grupos - materia 180 grupo X03 (omitida)
+2026-07-15 13:33:04	fila=78	estado=ERROR	SIASE: no existe en grupos - materia 177 grupo X03 (omitida)
+2026-07-15 13:33:07	fila=79	estado=ERROR	SIASE: no existe en grupos - materia 001 grupo X03 (omitida)
+2026-07-15 13:33:10	fila=80	estado=ERROR	SIASE: no existe en grupos - materia 178 grupo X03 (omitida)
+2026-07-15 13:33:12	fila=81	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X23 (omitida)
+2026-07-15 13:33:16	fila=82	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X23 (omitida)
+2026-07-15 13:33:20	fila=83	estado=ERROR	SIASE: no existe en grupos - materia 008 grupo X33 (omitida)
+2026-07-15 13:33:24	fila=84	estado=ERROR	SIASE: no existe en grupos - materia 010 grupo X33 (omitida)
+2026-07-15 13:33:25	fila=85	estado=EXCEPCION	FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-15 13:39:11	fila=53	estado=ERROR	SIASE: no existe en grupos - materia 001 grupo X01 (omitida)
+2026-07-15 13:39:17	fila=54	estado=ERROR	SIASE: no existe en grupos - materia 180 grupo X01 (omitida)
+2026-07-15 13:39:19	fila=55	estado=SECCION_NO_ENCONTRADA	No se encontro una seccion en pantalla
+2026-07-15 13:53:04	fila=53	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X01 (omitida)
+2026-07-15 13:53:11	fila=54	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X01 con nivel 45
+2026-07-15 13:53:18	fila=55	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X21 con nivel 15
+2026-07-15 13:53:26	fila=56	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X21 con nivel 15
+2026-07-15 13:53:33	fila=57	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X31 con nivel 15
+2026-07-15 13:53:40	fila=58	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X31 con nivel 15
+2026-07-15 13:53:47	fila=59	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X41 con nivel 15
+2026-07-15 13:53:55	fila=60	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X41 con nivel 15
+2026-07-15 13:54:02	fila=63	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X02 con nivel 45
+2026-07-15 13:54:09	fila=64	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X02 con nivel 45
+2026-07-15 13:54:16	fila=65	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X02 con nivel 45
+2026-07-15 13:54:19	fila=66	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X02 (omitida)
+2026-07-15 13:54:26	fila=67	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X02 con nivel 45
+2026-07-15 13:54:33	fila=68	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X22 con nivel 15
+2026-07-15 13:54:40	fila=69	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X22 con nivel 15
+2026-07-15 13:54:48	fila=70	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X32 con nivel 15
+2026-07-15 13:54:55	fila=71	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X32 con nivel 15
+2026-07-15 13:55:02	fila=72	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X42 con nivel 15
+2026-07-15 13:55:09	fila=73	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X42 con nivel 15
+2026-07-15 13:55:16	fila=76	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X03 con nivel 45
+2026-07-15 13:55:24	fila=77	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X03 con nivel 45
+2026-07-15 13:55:31	fila=78	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X03 con nivel 45
+2026-07-15 13:55:33	fila=79	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X03 (omitida)
+2026-07-15 13:55:41	fila=80	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X03 con nivel 45
+2026-07-15 13:55:48	fila=81	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X23 con nivel 15
+2026-07-15 13:55:55	fila=82	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X23 con nivel 15
+2026-07-15 13:56:02	fila=83	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X33 con nivel 15
+2026-07-15 13:56:09	fila=84	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X33 con nivel 15
+2026-07-15 13:56:17	fila=85	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X43 con nivel 15
+2026-07-15 13:56:24	fila=86	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X43 con nivel 15
+2026-07-15 13:56:31	fila=176	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X05 con nivel 45
+2026-07-15 13:56:38	fila=177	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X05 con nivel 45
+2026-07-15 13:56:40	fila=178	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X05 (omitida)
+2026-07-15 13:56:48	fila=179	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X05 con nivel 45
+2026-07-15 13:56:55	fila=180	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X05 con nivel 45
+2026-07-15 13:57:02	fila=181	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X25 con nivel 15
+2026-07-15 13:57:10	fila=182	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X25 con nivel 15
+2026-07-15 13:57:17	fila=183	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X35 con nivel 15
+2026-07-15 13:57:24	fila=184	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X35 con nivel 15
+2026-07-15 13:57:31	fila=185	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X45 con nivel 15
+2026-07-15 13:57:38	fila=186	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X45 con nivel 15
+2026-07-15 13:57:45	fila=189	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X06 con nivel 45
+2026-07-15 13:57:53	fila=190	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X06 con nivel 45
+2026-07-15 13:57:55	fila=191	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X06 (omitida)
+2026-07-15 13:58:02	fila=192	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X06 con nivel 45
+2026-07-15 13:58:10	fila=193	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X06 con nivel 45
+2026-07-15 13:58:17	fila=194	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X26 con nivel 15
+2026-07-15 13:58:24	fila=195	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X26 con nivel 15
+2026-07-15 13:58:31	fila=196	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X36 con nivel 15
+2026-07-15 13:58:38	fila=197	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X36 con nivel 15
+2026-07-15 13:58:45	fila=198	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X46 con nivel 15
+2026-07-15 13:58:53	fila=199	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X46 con nivel 15
+2026-07-15 13:59:00	fila=202	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X07 con nivel 45
+2026-07-15 13:59:07	fila=203	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X07 con nivel 45
+2026-07-15 13:59:09	fila=204	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X07 (omitida)
+2026-07-15 13:59:17	fila=205	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X07 con nivel 45
+2026-07-15 13:59:24	fila=206	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X07 con nivel 45
+2026-07-15 13:59:31	fila=207	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X27 con nivel 15
+2026-07-15 13:59:39	fila=208	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X27 con nivel 15
+2026-07-15 13:59:46	fila=209	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X37 con nivel 15
+2026-07-15 13:59:53	fila=210	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X37 con nivel 15
+2026-07-15 14:00:00	fila=211	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X47 con nivel 15
+2026-07-15 14:00:07	fila=212	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X47 con nivel 15
+2026-07-15 14:00:15	fila=215	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X08 con nivel 45
+2026-07-15 14:00:22	fila=216	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X08 con nivel 45
+2026-07-15 14:00:24	fila=217	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X08 (omitida)
+2026-07-15 14:00:32	fila=218	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X08 con nivel 45
+2026-07-15 14:00:39	fila=219	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X08 con nivel 45
+2026-07-15 14:00:46	fila=220	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X28 con nivel 15
+2026-07-15 14:00:53	fila=221	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X28 con nivel 15
+2026-07-15 14:01:00	fila=222	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X38 con nivel 15
+2026-07-15 14:01:07	fila=223	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X38 con nivel 15
+2026-07-15 14:01:15	fila=224	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X48 con nivel 15
+2026-07-15 14:01:22	fila=225	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X48 con nivel 15
+2026-07-15 14:01:29	fila=228	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X09 con nivel 45
+2026-07-15 14:01:36	fila=229	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X09 con nivel 45
+2026-07-15 14:01:39	fila=230	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X09 (omitida)
+2026-07-15 14:01:46	fila=231	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X09 con nivel 45
+2026-07-15 14:01:53	fila=232	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X09 con nivel 45
+2026-07-15 14:02:01	fila=233	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X29 con nivel 15
+2026-07-15 14:02:08	fila=234	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X29 con nivel 15
+2026-07-15 14:02:15	fila=235	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X39 con nivel 15
+2026-07-15 14:02:22	fila=236	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X39 con nivel 15
+2026-07-15 14:02:29	fila=237	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X49 con nivel 15
+2026-07-15 14:02:36	fila=238	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X49 con nivel 15
+2026-07-15 14:02:44	fila=241	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X10 con nivel 45
+2026-07-15 14:02:51	fila=242	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X10 con nivel 45
+2026-07-15 14:02:53	fila=243	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X10 (omitida)
+2026-07-15 14:03:01	fila=244	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X10 con nivel 45
+2026-07-15 14:03:08	fila=245	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X10 con nivel 45
+2026-07-15 14:03:15	fila=246	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X20 con nivel 15
+2026-07-15 14:03:22	fila=247	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X20 con nivel 15
+2026-07-15 14:03:29	fila=248	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X30 con nivel 15
+2026-07-15 14:03:37	fila=249	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X30 con nivel 15
+2026-07-15 14:03:44	fila=250	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X40 con nivel 15
+2026-07-15 14:03:51	fila=251	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X40 con nivel 15
+2026-07-15 14:03:58	fila=306	estado=OK	Materia ALGEBRA registrada con clave 178, grupo X04 con nivel 45
+2026-07-15 14:04:05	fila=307	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo X04 con nivel 45
+2026-07-15 14:04:08	fila=308	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo X04 (omitida)
+2026-07-15 14:04:15	fila=309	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 180, grupo X04 con nivel 45
+2026-07-15 14:04:22	fila=310	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 177, grupo X04 con nivel 45
+2026-07-15 14:04:30	fila=311	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X24 con nivel 15
+2026-07-15 14:04:37	fila=312	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X24 con nivel 15
+2026-07-15 14:04:44	fila=313	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X34 con nivel 15
+2026-07-15 14:04:51	fila=314	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X34 con nivel 15
+2026-07-15 14:04:58	fila=315	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo X44 con nivel 15
+2026-07-15 14:05:06	fila=316	estado=OK	Materia CULTURA DE PAZ registrada con clave 010, grupo X44 con nivel 15
+2026-07-15 14:05:13	fila=354	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X51 con nivel 30
+2026-07-15 14:05:20	fila=355	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 183, grupo X51 con nivel 40
+2026-07-15 14:05:27	fila=356	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X51 con nivel 35
+2026-07-15 14:05:34	fila=357	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X51 con nivel 35
+2026-07-15 14:05:42	fila=358	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X51 con nivel 15
+2026-07-15 14:05:49	fila=359	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X51 con nivel 15
+2026-07-15 14:05:56	fila=360	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X51 con nivel 15
+2026-07-15 14:06:03	fila=363	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 183, grupo X52 con nivel 40
+2026-07-15 14:06:10	fila=364	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X52 con nivel 40
+2026-07-15 14:06:18	fila=365	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X52 con nivel 30
+2026-07-15 14:06:25	fila=366	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X52 con nivel 24
+2026-07-15 14:06:32	fila=367	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X52 con nivel 15
+2026-07-15 14:06:39	fila=368	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X52 con nivel 15
+2026-07-15 14:06:46	fila=369	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X52 con nivel 15
+2026-07-15 14:06:53	fila=372	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X53 con nivel 15
+2026-07-15 14:07:01	fila=373	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X53 con nivel 15
+2026-07-15 14:07:08	fila=374	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X53 con nivel 30
+2026-07-15 14:07:15	fila=375	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 183, grupo X53 con nivel 40
+2026-07-15 14:07:22	fila=376	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X53 con nivel 24
+2026-07-15 14:07:30	fila=377	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X53 con nivel 40
+2026-07-15 14:07:37	fila=378	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X53 con nivel 15
+2026-07-15 14:07:44	fila=381	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X54 con nivel 15
+2026-07-15 14:07:51	fila=382	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X54 con nivel 30
+2026-07-15 14:07:58	fila=383	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X54 con nivel 30
+2026-07-15 14:08:05	fila=384	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 183, grupo X54 con nivel 40
+2026-07-15 14:08:12	fila=385	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X54 con nivel 40
+2026-07-15 14:08:20	fila=386	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X54 con nivel 15
+2026-07-15 14:08:27	fila=387	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X54 con nivel 15
+2026-07-15 14:08:34	fila=390	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 183, grupo X55 con nivel 35
+2026-07-15 14:08:41	fila=391	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X55 con nivel 35
+2026-07-15 14:08:48	fila=392	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X55 con nivel 40
+2026-07-15 14:08:55	fila=393	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X55 con nivel 24
+2026-07-15 14:09:02	fila=394	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X55 con nivel 15
+2026-07-15 14:09:10	fila=395	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X55 con nivel 15
+2026-07-15 14:09:17	fila=396	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X55 con nivel 15
+2026-07-15 14:09:24	fila=399	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 183, grupo X56 con nivel 40
+2026-07-15 14:09:31	fila=400	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X56 con nivel 30
+2026-07-15 14:09:38	fila=401	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X56 con nivel 30
+2026-07-15 14:09:46	fila=402	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X56 con nivel 40
+2026-07-15 14:09:53	fila=403	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X56 con nivel 15
+2026-07-15 14:10:00	fila=404	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X56 con nivel 15
+2026-07-15 14:10:07	fila=405	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X56 con nivel 15
+2026-07-15 14:10:14	fila=408	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X57 con nivel 35
+2026-07-15 14:10:21	fila=409	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X57 con nivel 35
+2026-07-15 14:10:29	fila=410	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X57 con nivel 30
+2026-07-15 14:10:36	fila=411	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X57 con nivel 15
+2026-07-15 14:10:43	fila=412	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X57 con nivel 15
+2026-07-15 14:10:50	fila=413	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X57 con nivel 15
+2026-07-15 14:10:57	fila=416	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X58 con nivel 35
+2026-07-15 14:11:04	fila=417	estado=OK	Materia CALCULO INTEGRAL registrada con clave 182, grupo X58 con nivel 15
+2026-07-15 14:11:11	fila=418	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 181, grupo X58 con nivel 30
+2026-07-15 14:11:18	fila=419	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X58 con nivel 15
+2026-07-15 14:11:25	fila=420	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X58 con nivel 15
+2026-07-15 14:11:33	fila=421	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X58 con nivel 15
+2026-07-15 14:11:40	fila=424	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X59 con nivel 25
+2026-07-15 14:11:47	fila=425	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X59 con nivel 15
+2026-07-15 14:11:54	fila=426	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X59 con nivel 15
+2026-07-15 14:12:01	fila=427	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X59 con nivel 15
+2026-07-15 14:12:08	fila=430	estado=OK	Materia PROGRAMACION BASICA registrada con clave 502, grupo X60 con nivel 25
+2026-07-15 14:12:15	fila=431	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X60 con nivel 15
+2026-07-15 14:12:23	fila=432	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X60 con nivel 15
+2026-07-15 14:12:30	fila=433	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X60 con nivel 15
+2026-07-15 14:12:37	fila=436	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X61 con nivel 15
+2026-07-15 14:12:44	fila=437	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X61 con nivel 15
+2026-07-15 14:12:51	fila=440	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X62 con nivel 15
+2026-07-15 14:12:58	fila=441	estado=OK	Materia CULTURA DE GENERO registrada con clave 094, grupo X62 con nivel 15
+2026-07-15 14:13:05	fila=444	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X63 con nivel 15
+2026-07-15 14:13:13	fila=445	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo X63 con nivel 15
+2026-07-15 14:13:20	fila=448	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X64 con nivel 15
+2026-07-15 14:13:27	fila=451	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X65 con nivel 15
+2026-07-15 14:13:34	fila=454	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X66 con nivel 15
+2026-07-15 14:13:41	fila=457	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X67 con nivel 15
+2026-07-15 14:13:48	fila=460	estado=OK	Materia ETICA Y CULTURA DE LA LEGALIDAD registrada con clave 009, grupo X68 con nivel 15
+2026-07-15 14:13:55	fila=566	estado=OK	Materia CALCULO DE VARIAS VARIABLES registrada con clave 305, grupo 011 con nivel 25
+2026-07-15 14:14:03	fila=567	estado=OK	Materia ALGEBRA LINEAL registrada con clave 306, grupo 011 con nivel 30
+2026-07-15 14:14:10	fila=568	estado=OK	Materia GEOMETRIA MODERNA registrada con clave 308, grupo 011 con nivel 30
+2026-07-15 14:14:17	fila=569	estado=OK	Materia MATEMATICAS DISCRETAS registrada con clave 307, grupo 011 con nivel 30
+2026-07-15 14:14:24	fila=570	estado=OK	Materia PROGRAMACION ESTRUCTURADA registrada con clave 503, grupo 011 con nivel 30
+2026-07-15 14:14:31	fila=571	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTR registrada con clave 504, grupo 011 con nivel 15
+2026-07-15 14:14:39	fila=574	estado=OK	Materia METODOS DIFERENCIALES registrada con clave 401, grupo 021 con nivel 40
+2026-07-15 14:14:46	fila=575	estado=OK	Materia PROBABILIDAD Y ESTADISTICA registrada con clave 404, grupo 021 con nivel 30
+2026-07-15 14:14:53	fila=576	estado=OK	Materia ALGEBRA LINEAL registrada con clave 306, grupo 021 con nivel 40
+2026-07-15 14:15:00	fila=577	estado=OK	Materia CALCULO DE VARIAS VARIABLES registrada con clave 305, grupo 021 con nivel 40
+2026-07-15 14:15:07	fila=578	estado=OK	Materia GRAVITACION, FLUIDOS Y CALOR registrada con clave 402, grupo 021 con nivel 25
+2026-07-15 14:15:14	fila=579	estado=OK	Materia LENGUAJES DE PROGRAMACION registrada con clave 405, grupo 021 con nivel 30
+2026-07-15 14:15:21	fila=580	estado=OK	Materia LABORATORIO DE GRAVITACION, FLUIDOS Y CALOR registrada con clave 403, grupo 021 con nivel 15
+2026-07-15 14:15:28	fila=583	estado=OK	Materia METODOS DIFERENCIALES registrada con clave 401, grupo 022 con nivel 30
+2026-07-15 14:15:36	fila=584	estado=OK	Materia LABORATORIO DE GRAVITACION, FLUIDOS Y CALOR registrada con clave 403, grupo 022 con nivel 15
+2026-07-15 14:15:43	fila=585	estado=OK	Materia PROBABILIDAD Y ESTADISTICA registrada con clave 404, grupo 022 con nivel 30
+2026-07-15 14:15:50	fila=586	estado=OK	Materia LENGUAJES DE PROGRAMACION registrada con clave 405, grupo 022 con nivel 30
+2026-07-15 14:15:57	fila=587	estado=OK	Materia GRAVITACION, FLUIDOS Y CALOR registrada con clave 402, grupo 022 con nivel 30
+2026-07-15 14:16:04	fila=620	estado=OK	Materia ALGEBRA LINEAL registrada con clave 306, grupo 041 con nivel 35
+2026-07-15 14:16:11	fila=621	estado=OK	Materia PROBABILIDAD BASICA registrada con clave 604, grupo 041 con nivel 35
+2026-07-15 14:16:19	fila=622	estado=OK	Materia CALCULO DE VARIAS VARIABLES registrada con clave 305, grupo 041 con nivel 35
+2026-07-15 14:16:26	fila=623	estado=OK	Materia ANALISIS DE DATOS registrada con clave 603, grupo 041 con nivel 35
+2026-07-15 14:16:33	fila=624	estado=OK	Materia MATEMATICAS FINANCIERAS registrada con clave 602, grupo 041 con nivel 30
+2026-07-15 14:16:40	fila=625	estado=OK	Materia CONTEXTO ECONOMICO GEOPOLITICO registrada con clave 605, grupo 041 con nivel 25
+2026-07-15 14:16:47	fila=626	estado=OK	Materia SEGURO DE VIDA registrada con clave 601, grupo 041 con nivel 35
+2026-07-15 14:16:54	fila=629	estado=OK	Materia ALGEBRA LINEAL registrada con clave 306, grupo 042 con nivel 35
+2026-07-15 14:17:02	fila=630	estado=OK	Materia ANALISIS DE DATOS registrada con clave 603, grupo 042 con nivel 35
+2026-07-15 14:17:09	fila=631	estado=OK	Materia CALCULO DE VARIAS VARIABLES registrada con clave 305, grupo 042 con nivel 35
+2026-07-15 14:17:16	fila=632	estado=OK	Materia PROBABILIDAD BASICA registrada con clave 604, grupo 042 con nivel 30
+2026-07-15 14:17:23	fila=633	estado=OK	Materia MATEMATICAS FINANCIERAS registrada con clave 602, grupo 042 con nivel 30
+2026-07-15 14:17:30	fila=634	estado=OK	Materia CONTEXTO ECONOMICO GEOPOLITICO registrada con clave 605, grupo 042 con nivel 25
+2026-07-15 14:17:38	fila=635	estado=OK	Materia SEGURO DE VIDA registrada con clave 601, grupo 042 con nivel 35
+2026-07-15 14:17:45	fila=638	estado=OK	Materia PROBABILIDAD BASICA registrada con clave 604, grupo 043 con nivel 35
+2026-07-15 14:17:52	fila=639	estado=OK	Materia ANALISIS DE DATOS registrada con clave 603, grupo 043 con nivel 30
+2026-07-15 14:17:59	fila=640	estado=OK	Materia ALGEBRA LINEAL registrada con clave 306, grupo 043 con nivel 35
+2026-07-15 14:18:06	fila=641	estado=OK	Materia CALCULO DE VARIAS VARIABLES registrada con clave 305, grupo 043 con nivel 35
+2026-07-15 14:18:13	fila=642	estado=OK	Materia CONTEXTO ECONOMICO GEOPOLITICO registrada con clave 605, grupo 043 con nivel 25
+2026-07-15 14:18:21	fila=643	estado=OK	Materia SEGURO DE VIDA registrada con clave 601, grupo 043 con nivel 35
+2026-07-15 14:18:28	fila=644	estado=OK	Materia MATEMATICAS FINANCIERAS registrada con clave 602, grupo 043 con nivel 30
+2026-07-15 14:18:35	fila=647	estado=OK	Materia ALGEBRA LINEAL registrada con clave 306, grupo 044 con nivel 30
+2026-07-15 14:18:42	fila=648	estado=OK	Materia CONTEXTO ECONOMICO GEOPOLITICO registrada con clave 605, grupo 044 con nivel 20
+2026-07-15 14:18:46	fila=651	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 601 grupo 051 (omitida)
+2026-07-15 14:18:50	fila=652	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 603 grupo 051 (omitida)
+2026-07-15 14:18:57	fila=680	estado=OK	Materia MATEMATICAS DISCRETAS registrada con clave 307, grupo 061 con nivel 30
+2026-07-15 14:19:04	fila=681	estado=OK	Materia SEÑALES DE TRANSMISION registrada con clave 201, grupo 061 con nivel 30
+2026-07-15 14:19:12	fila=682	estado=OK	Materia PROGRAMACION PARA CIBERSEGURIDAD registrada con clave 204, grupo 061 con nivel 25
+2026-07-15 14:19:19	fila=683	estado=OK	Materia ALGEBRA LINEAL registrada con clave 306, grupo 061 con nivel 30
+2026-07-15 14:19:26	fila=684	estado=OK	Materia FUNDAMENTOS DE SISTEMAS OPERATIV registrada con clave 203, grupo 061 con nivel 30
+2026-07-15 14:19:33	fila=685	estado=OK	Materia FUNDAMENTOS DE LA SEGURIDAD INFO registrada con clave 202, grupo 061 con nivel 30
+2026-07-15 14:19:40	fila=688	estado=OK	Materia ECUACIONES DIFERENCIALES registrada con clave 309, grupo 011 con nivel 20
+2026-07-15 14:19:48	fila=689	estado=OK	Materia CALCULO VECTORIAL  registrada con clave 313, grupo 011 con nivel 20
+2026-07-15 14:19:55	fila=690	estado=OK	Materia MATEMATICAS COMPUTACIONALES registrada con clave 311, grupo 011 con nivel 15
+2026-07-15 14:20:02	fila=691	estado=OK	Materia PROBABILIDAD registrada con clave 314, grupo 011 con nivel 20
+2026-07-15 14:20:09	fila=692	estado=OK	Materia VARIABLE COMPLEJA registrada con clave 310, grupo 011 con nivel 20
+2026-07-15 14:20:16	fila=693	estado=OK	Materia TOPICOS DE ALGEBRA LINEAL registrada con clave 312, grupo 011 con nivel 20
+2026-07-15 14:20:24	fila=696	estado=OK	Materia ECUACIONES DIFERENCIALES registrada con clave 309, grupo 012 con nivel 1
+2026-07-15 14:20:31	fila=699	estado=OK	Materia CALCULO VECTORIAL  registrada con clave 313, grupo 021 con nivel 40
+2026-07-15 14:20:38	fila=700	estado=OK	Materia DIDACTICA DE LA FISICA registrada con clave 410, grupo 021 con nivel 30
+2026-07-15 14:20:45	fila=701	estado=OK	Materia METODOS NUMERICOS registrada con clave 407, grupo 021 con nivel 40
+2026-07-15 14:20:52	fila=702	estado=OK	Materia DISEÑO EXPERIMENTAL registrada con clave 409, grupo 021 con nivel 40
+2026-07-15 14:20:59	fila=703	estado=OK	Materia ELECTRICIDAD registrada con clave 406, grupo 021 con nivel 40
+2026-07-15 14:21:07	fila=704	estado=OK	Materia VARIABLE COMPLEJA registrada con clave 310, grupo 021 con nivel 35
+2026-07-15 14:21:14	fila=705	estado=OK	Materia MECANICA TEORICA registrada con clave 408, grupo 021 con nivel 25
+2026-07-15 14:21:21	fila=708	estado=OK	Materia MECANICA TEORICA registrada con clave 408, grupo 022 con nivel 25
+2026-07-15 14:21:28	fila=743	estado=OK	Materia ECUACIONES DIFERENCIALES registrada con clave 309, grupo 041 con nivel 35
+2026-07-15 14:21:35	fila=744	estado=OK	Materia PROBABILIDAD AVANZADA registrada con clave 606, grupo 041 con nivel 35
+2026-07-15 14:21:43	fila=745	estado=OK	Materia PROGAMACION LINEAL registrada con clave 322, grupo 041 con nivel 35
+2026-07-15 14:21:50	fila=746	estado=OK	Materia ECONOMIA registrada con clave 607, grupo 041 con nivel 35
+2026-07-15 14:21:57	fila=747	estado=OK	Materia CONTABILIDAD registrada con clave 610, grupo 041 con nivel 35
+2026-07-15 14:22:04	fila=748	estado=OK	Materia MATEMATICAS FINANCIERAS AVANZADAS registrada con clave 609, grupo 041 con nivel 35
+2026-07-15 14:22:12	fila=749	estado=OK	Materia SEGURO DE DAÑOS registrada con clave 608, grupo 041 con nivel 35
+2026-07-15 14:22:19	fila=752	estado=OK	Materia PROBABILIDAD AVANZADA registrada con clave 606, grupo 042 con nivel 35
+2026-07-15 14:22:26	fila=753	estado=OK	Materia ECONOMIA registrada con clave 607, grupo 042 con nivel 30
+2026-07-15 14:22:33	fila=754	estado=OK	Materia PROGAMACION LINEAL registrada con clave 322, grupo 042 con nivel 35
+2026-07-15 14:22:41	fila=755	estado=OK	Materia ECUACIONES DIFERENCIALES registrada con clave 309, grupo 042 con nivel 40
+2026-07-15 14:22:48	fila=756	estado=OK	Materia MATEMATICAS FINANCIERAS AVANZADAS registrada con clave 609, grupo 042 con nivel 35
+2026-07-15 14:22:55	fila=757	estado=OK	Materia SEGURO DE DAÑOS registrada con clave 608, grupo 042 con nivel 35
+2026-07-15 14:23:02	fila=758	estado=OK	Materia CONTABILIDAD registrada con clave 610, grupo 042 con nivel 30
+2026-07-15 14:23:09	fila=761	estado=OK	Materia ECUACIONES DIFERENCIALES registrada con clave 309, grupo 043 con nivel 35
+2026-07-15 14:23:17	fila=762	estado=OK	Materia ECONOMIA registrada con clave 607, grupo 043 con nivel 
+2026-07-15 14:23:24	fila=763	estado=OK	Materia CONTABILIDAD registrada con clave 610, grupo 043 con nivel 
+2026-07-15 14:23:31	fila=808	estado=OK	Materia LABORATORIO DE FUNDAMENTOS DE RE registrada con clave 210, grupo 061 con nivel 21
+2026-07-15 14:23:38	fila=809	estado=OK	Materia NORMATIVIDAD Y REGULACIONES DE D registrada con clave 208, grupo 061 con nivel 30
+2026-07-15 14:23:45	fila=810	estado=OK	Materia TEORIA DE AUTOMATAS registrada con clave 206, grupo 061 con nivel 30
+2026-07-15 14:23:53	fila=811	estado=OK	Materia PROGRAMA DE SEGURIDAD registrada con clave 205, grupo 061 con nivel 30
+2026-07-15 14:24:00	fila=812	estado=OK	Materia CRIPTOGRAFIA registrada con clave 207, grupo 061 con nivel 30
+2026-07-15 14:24:07	fila=813	estado=OK	Materia TEORIA DE LA INFORMACION registrada con clave 211, grupo 061 con nivel 30
+2026-07-15 14:24:14	fila=814	estado=OK	Materia FUNDAMENTOS DE REDES registrada con clave 209, grupo 061 con nivel 24
+2026-07-15 14:24:21	fila=817	estado=OK	Materia HISTORIA DE LAS MATEMATICAS registrada con clave 318, grupo 011 con nivel 30
+2026-07-15 14:24:29	fila=818	estado=OK	Materia ESTADISTICA registrada con clave 315, grupo 011 con nivel 30
+2026-07-15 14:24:32	fila=819	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 319 grupo 011 (omitida)
+2026-07-15 14:24:40	fila=820	estado=OK	Materia TEORIA DE GRUPOS registrada con clave 316, grupo 011 con nivel 30
+2026-07-15 14:24:47	fila=821	estado=OK	Materia TOPICOS DE ECUACIONES DIFERENCIALES registrada con clave 317, grupo 011 con nivel 30
+2026-07-15 14:24:54	fila=824	estado=OK	Materia INTRODUCCION A LA NANOTECNOLOGIA registrada con clave 431, grupo 021 con nivel 20
+2026-07-15 14:25:01	fila=825	estado=OK	Materia TERMODINAMICA registrada con clave 412, grupo 021 con nivel 30
+2026-07-15 14:25:09	fila=826	estado=OK	Materia FISICA MODERNA registrada con clave 416, grupo 021 con nivel 30
+2026-07-15 14:25:16	fila=827	estado=OK	Materia ONDAS Y MAGNETISMO registrada con clave 413, grupo 021 con nivel 30
+2026-07-15 14:25:23	fila=828	estado=OK	Materia MECANICA DE SISTEMAS CON RESTRIC registrada con clave 415, grupo 021 con nivel 30
+2026-07-15 14:25:30	fila=829	estado=OK	Materia FUNDAMENTOS DE ASTROFISICA registrada con clave 430, grupo 021 con nivel 20
+2026-07-15 14:25:37	fila=830	estado=OK	Materia METODOS DE LA FISICA TEORICA registrada con clave 411, grupo 021 con nivel 30
+2026-07-15 14:25:45	fila=831	estado=OK	Materia QUIMICA registrada con clave 434, grupo 021 con nivel 15
+2026-07-15 14:25:52	fila=832	estado=OK	Materia LAB DE ONDAS Y MAGNETISMO registrada con clave 414, grupo 021 con nivel 15
+2026-07-15 14:26:00	fila=835	estado=OK	Materia METODOS DE LA FISICA TEORICA registrada con clave 411, grupo 022 con nivel 30
+2026-07-15 14:26:07	fila=836	estado=OK	Materia ONDAS Y MAGNETISMO registrada con clave 413, grupo 022 con nivel 30
+2026-07-15 14:26:14	fila=837	estado=OK	Materia TERMODINAMICA registrada con clave 412, grupo 022 con nivel 30
+2026-07-15 14:26:22	fila=838	estado=OK	Materia MECANICA DE SISTEMAS CON RESTRIC registrada con clave 415, grupo 022 con nivel 30
+2026-07-15 14:26:29	fila=839	estado=OK	Materia FISICA MODERNA registrada con clave 416, grupo 022 con nivel 30
+2026-07-15 14:26:36	fila=840	estado=OK	Materia LAB DE ONDAS Y MAGNETISMO registrada con clave 414, grupo 022 con nivel 15
+2026-07-15 14:26:43	fila=843	estado=OK	Materia LAB DE ONDAS Y MAGNETISMO registrada con clave 414, grupo 023 con nivel 15
+2026-07-15 14:26:51	fila=846	estado=OK	Materia LAB DE ONDAS Y MAGNETISMO registrada con clave 414, grupo 024 con nivel 15
+2026-07-15 14:26:58	fila=849	estado=OK	Materia LAB DE ONDAS Y MAGNETISMO registrada con clave 414, grupo 025 con nivel 15
+2026-07-15 14:27:05	fila=877	estado=OK	Materia CONTABILIDAD DE SEGUROS registrada con clave 612, grupo 041 con nivel 35
+2026-07-15 14:27:12	fila=878	estado=OK	Materia ANALISIS NUMERICO registrada con clave 337, grupo 041 con nivel 35
+2026-07-15 14:27:19	fila=879	estado=OK	Materia INFERENCIA ESTADISTICA registrada con clave 611, grupo 041 con nivel 35
+2026-07-15 14:27:27	fila=880	estado=OK	Materia MERCADOTECNIA registrada con clave 630, grupo 041 con nivel 30
+2026-07-15 14:27:34	fila=881	estado=OK	Materia INVESTIGACION DE OPERACIONES registrada con clave 328, grupo 041 con nivel 35
+2026-07-15 14:27:41	fila=882	estado=OK	Materia CALCULO ACTUARIAL registrada con clave 614, grupo 041 con nivel 35
+2026-07-15 14:27:48	fila=883	estado=OK	Materia ADMINISTRACION registrada con clave 631, grupo 041 con nivel 30
+2026-07-15 14:27:56	fila=884	estado=OK	Materia PORTAFOLIO DE INVERSION registrada con clave 613, grupo 041 con nivel 35
+2026-07-15 14:28:03	fila=887	estado=OK	Materia INVESTIGACION DE OPERACIONES registrada con clave 328, grupo 042 con nivel 35
+2026-07-15 14:28:10	fila=888	estado=OK	Materia MERCADOTECNIA registrada con clave 630, grupo 042 con nivel 30
+2026-07-15 14:28:17	fila=889	estado=OK	Materia ANALISIS NUMERICO registrada con clave 337, grupo 042 con nivel 25
+2026-07-15 14:28:24	fila=890	estado=OK	Materia CALCULO ACTUARIAL registrada con clave 614, grupo 042 con nivel 35
+2026-07-15 14:28:32	fila=891	estado=OK	Materia CONTABILIDAD DE SEGUROS registrada con clave 612, grupo 042 con nivel 35
+2026-07-15 14:28:39	fila=892	estado=OK	Materia INFERENCIA ESTADISTICA registrada con clave 611, grupo 042 con nivel 35
+2026-07-15 14:28:47	fila=893	estado=OK	Materia PORTAFOLIO DE INVERSION registrada con clave 613, grupo 042 con nivel 35
+2026-07-15 14:28:54	fila=896	estado=OK	Materia PORTAFOLIO DE INVERSION registrada con clave 613, grupo 043 con nivel 30
+2026-07-15 14:29:01	fila=937	estado=OK	Materia TEORIA DE LA INFORMACION APLICADA registrada con clave 214, grupo 061 con nivel 30
+2026-07-15 14:29:08	fila=938	estado=OK	Materia SEGURIDAD EN BASE DE DATOS registrada con clave 212, grupo 061 con nivel 35
+2026-07-15 14:29:16	fila=939	estado=OK	Materia SEGURIDAD EN APLICACIONES registrada con clave 217, grupo 061 con nivel 35
+2026-07-15 14:29:21	fila=940	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 215 grupo 061 (omitida)
+2026-07-15 14:29:28	fila=941	estado=OK	Materia ADMINISTRACION DE RIESGOS DE SEGURIDAD registrada con clave 219, grupo 061 con nivel 35
+2026-07-15 14:29:36	fila=942	estado=OK	Materia LABORATORIO EN SEGURIDAD EN BASE registrada con clave 213, grupo 061 con nivel 20
+2026-07-15 14:29:43	fila=943	estado=OK	Materia LABORATORIO DE SEGURIDAD DE APLICACIONES registrada con clave 218, grupo 061 con nivel 20
+2026-07-15 14:29:50	fila=944	estado=OK	Materia LABORATORIO DE CONMUTACION DE REDES LOCALES registrada con clave 216, grupo 061 con nivel 20
+2026-07-15 14:29:57	fila=947	estado=OK	Materia SEGURIDAD EN BASE DE DATOS registrada con clave 212, grupo 062 con nivel 35
+2026-07-15 14:30:05	fila=948	estado=OK	Materia CONMUTACION DE REDES LOCALES registrada con clave 215, grupo 062 con nivel 35
+2026-07-15 14:30:12	fila=949	estado=OK	Materia ADMINISTRACION DE RIESGOS DE SEGURIDAD registrada con clave 219, grupo 062 con nivel 35
+2026-07-15 14:30:19	fila=950	estado=OK	Materia SEGURIDAD EN APLICACIONES registrada con clave 217, grupo 062 con nivel 35
+2026-07-15 14:30:26	fila=951	estado=OK	Materia LABORATORIO DE SEGURIDAD DE APLICACIONES registrada con clave 218, grupo 062 con nivel 20
+2026-07-15 14:30:34	fila=952	estado=OK	Materia LABORATORIO EN SEGURIDAD EN BASE registrada con clave 213, grupo 062 con nivel 20
+2026-07-15 14:30:41	fila=953	estado=OK	Materia LABORATORIO DE CONMUTACION DE REDES LOCALES registrada con clave 216, grupo 062 con nivel 20
+2026-07-15 14:30:48	fila=956	estado=OK	Materia SEGURIDAD EN BASE DE DATOS registrada con clave 212, grupo 063 con nivel 
+2026-07-15 14:30:55	fila=957	estado=OK	Materia CONMUTACION DE REDES LOCALES registrada con clave 215, grupo 063 con nivel 25
+2026-07-15 14:31:03	fila=958	estado=OK	Materia LABORATORIO EN SEGURIDAD EN BASE registrada con clave 213, grupo 063 con nivel 20
+2026-07-15 14:31:10	fila=959	estado=OK	Materia LABORATORIO DE SEGURIDAD DE APLICACIONES registrada con clave 218, grupo 063 con nivel 16
+2026-07-15 14:31:17	fila=960	estado=OK	Materia LABORATORIO DE CONMUTACION DE REDES LOCALES registrada con clave 216, grupo 063 con nivel 20
+2026-07-15 14:31:24	fila=963	estado=OK	Materia LABORATORIO DE CONMUTACION DE REDES LOCALES registrada con clave 216, grupo 064 con nivel 20
+2026-07-15 14:31:32	fila=966	estado=OK	Materia MINERIA DE DATOS registrada con clave 321, grupo 011 con nivel 15
+2026-07-15 14:31:39	fila=967	estado=OK	Materia ANALISIS MATEMATICO registrada con clave 320, grupo 011 con nivel 30
+2026-07-15 14:31:46	fila=968	estado=OK	Materia MATEMATICA EDUCATIVA registrada con clave 324, grupo 011 con nivel 30
+2026-07-15 14:31:53	fila=969	estado=OK	Materia TEORIA DE ANILLOS Y CAMPOS registrada con clave 323, grupo 011 con nivel 30
+2026-07-15 14:32:01	fila=970	estado=OK	Materia PROGRAMACION LINEAL registrada con clave 322, grupo 011 con nivel 30
+2026-07-15 14:32:08	fila=973	estado=OK	Materia CIRCUITOS ELECTRICOS registrada con clave 421, grupo 021 con nivel 30
+2026-07-15 14:32:15	fila=974	estado=OK	Materia TEORIA ELECTROSTATICA registrada con clave 419, grupo 021 con nivel 15
+2026-07-15 14:32:22	fila=975	estado=OK	Materia FISICA COMPUTACIONAL registrada con clave 422, grupo 021 con nivel 15
+2026-07-15 14:32:30	fila=976	estado=OK	Materia INTRODUCCION A LA MECANICA CUANTICA registrada con clave 420, grupo 021 con nivel 15
+2026-07-15 14:32:37	fila=977	estado=OK	Materia FISICA ESTADISTICA registrada con clave 418, grupo 021 con nivel 30
+2026-07-15 14:32:44	fila=978	estado=OK	Materia CALCULO VARIACIONAL Y TENSIORAL registrada con clave 417, grupo 021 con nivel 15
+2026-07-15 14:32:51	fila=981	estado=OK	Materia TEORIA ELECTROSTATICA registrada con clave 419, grupo 022 con nivel 15
+2026-07-15 14:32:58	fila=982	estado=OK	Materia INTRODUCCION A LA MECANICA CUANTICA registrada con clave 420, grupo 022 con nivel 15
+2026-07-15 14:33:06	fila=983	estado=OK	Materia CALCULO VARIACIONAL Y TENSIORAL registrada con clave 417, grupo 022 con nivel 15
+2026-07-15 14:33:13	fila=984	estado=OK	Materia FISICA COMPUTACIONAL registrada con clave 422, grupo 022 con nivel 15
+2026-07-15 14:33:20	fila=1006	estado=OK	Materia SIMULACION registrada con clave 344, grupo 041 con nivel 35
+2026-07-15 14:33:27	fila=1007	estado=OK	Materia PROCESOS ESTOCASTICOS registrada con clave 615, grupo 041 con nivel 35
+2026-07-15 14:33:35	fila=1008	estado=OK	Materia COMPORTAMIENTO ORGAIZACIONAL registrada con clave 633, grupo 041 con nivel 30
+2026-07-15 14:33:42	fila=1009	estado=OK	Materia LEGISLACION DE SEGUROS registrada con clave 634, grupo 041 con nivel 30
+2026-07-15 14:33:49	fila=1010	estado=OK	Materia MATEMATICAS ACTUARIALES registrada con clave 618, grupo 041 con nivel 35
+2026-07-15 14:33:56	fila=1011	estado=OK	Materia METODOS ESTADISTICOS registrada con clave 616, grupo 041 con nivel 40
+2026-07-15 14:34:04	fila=1012	estado=OK	Materia PLANEACION ESTRATEGICA registrada con clave 617, grupo 041 con nivel 35
+2026-07-15 14:34:11	fila=1015	estado=OK	Materia SIMULACION registrada con clave 344, grupo 042 con nivel 35
+2026-07-15 14:34:18	fila=1016	estado=OK	Materia PROCESOS ESTOCASTICOS registrada con clave 615, grupo 042 con nivel 35
+2026-07-15 14:34:25	fila=1017	estado=OK	Materia PLANEACION ESTRATEGICA registrada con clave 617, grupo 042 con nivel 35
+2026-07-15 14:34:33	fila=1055	estado=OK	Materia INGLÉS PARA TECNOLOGÍAS registrada con clave 222, grupo 061 con nivel 25
+2026-07-15 14:34:40	fila=1056	estado=OK	Materia INTERCONEXIÓN DE REDES LOCALES registrada con clave 223, grupo 061 con nivel 35
+2026-07-15 14:34:47	fila=1057	estado=OK	Materia SEGURIDAD EN TELECOMUNICACIONES registrada con clave 248, grupo 061 con nivel 30
+2026-07-15 14:34:54	fila=1058	estado=OK	Materia MÉTODOS ALTERNOS DE SOLUCIÓN DE CONTROVERSIAS registrada con clave 245, grupo 061 con nivel 35
+2026-07-15 14:35:01	fila=1059	estado=OK	Materia DERECHO INFORMÁTICO registrada con clave 220, grupo 061 con nivel 35
+2026-07-15 14:35:09	fila=1060	estado=OK	Materia SEGURIDAD PERIMETRAL registrada con clave 249, grupo 061 con nivel 25
+2026-07-15 14:35:16	fila=1061	estado=OK	Materia DESARROLLO DE SOFTWARE SEGURO registrada con clave 244, grupo 061 con nivel 30
+2026-07-15 14:35:23	fila=1062	estado=OK	Materia SEGURIDAD EN SISTEMAS OPERATIVOS registrada con clave 243, grupo 061 con nivel 20
+2026-07-15 14:35:30	fila=1063	estado=OK	Materia DISEÑO DE POLÍTICAS DE SEGURIDAD registrada con clave 221, grupo 061 con nivel 35
+2026-07-15 14:35:37	fila=1064	estado=OK	Materia LABORATORIO DE INTERCONEXIÓN DE REDES LOCALES registrada con clave 224, grupo 061 con nivel 16
+2026-07-15 14:35:45	fila=1067	estado=OK	Materia EDUCACIÓN, CONCIENTIZACIÓN Y E registrada con clave 247, grupo 062 con nivel 20
+2026-07-15 14:35:52	fila=1068	estado=OK	Materia INGLÉS PARA TECNOLOGÍAS registrada con clave 222, grupo 062 con nivel 25
+2026-07-15 14:35:59	fila=1069	estado=OK	Materia INTERCONEXIÓN DE REDES LOCALES registrada con clave 223, grupo 062 con nivel 35
+2026-07-15 14:36:07	fila=1070	estado=OK	Materia LABORATORIO DE INTERCONEXIÓN DE REDES LOCALES registrada con clave 224, grupo 062 con nivel 16
+2026-07-15 14:36:14	fila=1073	estado=OK	Materia INTERCONEXIÓN DE REDES LOCALES registrada con clave 223, grupo 063 con nivel 25
+2026-07-15 14:36:21	fila=1076	estado=OK	Materia LOGICA Y CONJUNTOS registrada con clave 341, grupo 011 con nivel 20
+2026-07-15 14:36:28	fila=1077	estado=OK	Materia ANALISIS NUMERICO registrada con clave 337, grupo 011 con nivel 30
+2026-07-15 14:36:35	fila=1078	estado=OK	Materia TOPOLOGIA registrada con clave 326, grupo 011 con nivel 25
+2026-07-15 14:36:43	fila=1079	estado=OK	Materia INVESTIGACION DE OPERACIONES registrada con clave 328, grupo 011 con nivel 30
+2026-07-15 14:36:50	fila=1080	estado=OK	Materia TOPICOS DE ANALISIS MATEMATICOS registrada con clave 325, grupo 011 con nivel 30
+2026-07-15 14:36:57	fila=1081	estado=OK	Materia ENSEÑANZA DE LAS CIENCIAS FISICO registrada con clave 327, grupo 011 con nivel 30
+2026-07-15 14:37:04	fila=1084	estado=OK	Materia MECANICA CUANTICA registrada con clave 425, grupo 021 con nivel 15
+2026-07-15 14:37:11	fila=1085	estado=OK	Materia ELECTRONICA registrada con clave 426, grupo 021 con nivel 30
+2026-07-15 14:37:19	fila=1086	estado=OK	Materia FISICA EXPERIMENTAL registrada con clave 427, grupo 021 con nivel 30
+2026-07-15 14:37:26	fila=1087	estado=OK	Materia OPTICA Y APLICACIONES registrada con clave 438, grupo 021 con nivel 10
+2026-07-15 14:37:33	fila=1088	estado=OK	Materia APLICACIONES DE FISICA ESTADISTI registrada con clave 423, grupo 021 con nivel 30
+2026-07-15 14:37:40	fila=1089	estado=OK	Materia TEORIA ELECTRODINAMICA registrada con clave 424, grupo 021 con nivel 30
+2026-07-15 14:37:47	fila=1090	estado=OK	Materia CIENCIA DE MATERIALES registrada con clave 439, grupo 021 con nivel 10
+2026-07-15 14:37:54	fila=1091	estado=OK	Materia RELATIVIDAD registrada con clave 437, grupo 021 con nivel 10
+2026-07-15 14:38:02	fila=1094	estado=OK	Materia MECANICA CUANTICA registrada con clave 425, grupo 022 con nivel 15
+2026-07-15 14:38:09	fila=1129	estado=OK	Materia ESTADÍSTICA APLICADA registrada con clave 619, grupo 041 con nivel 25
+2026-07-15 14:38:16	fila=1130	estado=OK	Materia MATEMÁTICAS ACTUARIALES DEL SEGURO DE DAÑOS  registrada con clave 622, grupo 041 con nivel 35
+2026-07-15 14:38:23	fila=1131	estado=OK	Materia PENSIONES registrada con clave 623, grupo 041 con nivel 35
+2026-07-15 14:38:30	fila=1132	estado=OK	Materia MUESTREO registrada con clave 339, grupo 041 con nivel 20
+2026-07-15 14:38:38	fila=1133	estado=OK	Materia ECONOMETRÍA FINANCIERA registrada con clave 635, grupo 041 con nivel 16
+2026-07-15 14:38:45	fila=1134	estado=OK	Materia ESTADÍSTICA MULTIVARIADA registrada con clave 636, grupo 041 con nivel 30
+2026-07-15 14:38:52	fila=1135	estado=OK	Materia DEMOGRAFÍA registrada con clave 620, grupo 041 con nivel 30
+2026-07-15 14:38:59	fila=1136	estado=OK	Materia PRODUCTOS FINANCIEROS DERIVADOS registrada con clave 621, grupo 041 con nivel 35
+2026-07-15 14:39:07	fila=1139	estado=OK	Materia ESTADÍSTICA APLICADA registrada con clave 619, grupo 042 con nivel 25
+2026-07-15 14:39:14	fila=1140	estado=OK	Materia PRODUCTOS FINANCIEROS DERIVADOS registrada con clave 621, grupo 042 con nivel 30
+2026-07-15 14:39:21	fila=1141	estado=OK	Materia PENSIONES registrada con clave 623, grupo 042 con nivel 25
+2026-07-15 14:39:28	fila=1142	estado=OK	Materia DEMOGRAFÍA registrada con clave 620, grupo 042 con nivel 50
+2026-07-15 14:39:35	fila=1143	estado=OK	Materia MATEMÁTICAS ACTUARIALES DEL SEGURO DE DAÑOS  registrada con clave 622, grupo 042 con nivel 25
+2026-07-15 14:39:43	fila=1199	estado=OK	Materia PROGRAMACIÓN AVANZADA PARA CIBERSEGURIDAD registrada con clave 253, grupo 061 con nivel 30
+2026-07-15 14:39:50	fila=1200	estado=OK	Materia INTERCONEXIÓN DE REDES GLOBALES registrada con clave 252, grupo 061 con nivel 25
+2026-07-15 14:39:57	fila=1201	estado=OK	Materia RECONOCIMIENTO Y DETECCIÓN DE AMENAZAS registrada con clave 254, grupo 061 con nivel 30
+2026-07-15 14:40:04	fila=1202	estado=OK	Materia APLICACIONES BASADAS EN CADENAS DE BLOQUES registrada con clave 257, grupo 061 con nivel 30
+2026-07-15 14:40:11	fila=1203	estado=OK	Materia DISEÑO DE ARQUITECTURAS DE SEGURIDAD INFORM registrada con clave 227, grupo 061 con nivel 30
+2026-07-15 14:40:19	fila=1204	estado=OK	Materia GOBIERNO, RIESGO Y CUMPLIMIENTO registrada con clave 229, grupo 061 con nivel 30
+2026-07-15 14:40:26	fila=1205	estado=OK	Materia CONTROL DE ACCESOS registrada con clave 225, grupo 061 con nivel 30
+2026-07-15 14:40:33	fila=1206	estado=OK	Materia LABORATORIO DE CONTROL DE ACCESOS registrada con clave 226, grupo 061 con nivel 16
+2026-07-15 14:40:40	fila=1207	estado=OK	Materia OPERACIÓN DE LA SEGURIDAD registrada con clave 228, grupo 061 con nivel 30
+2026-07-15 14:40:47	fila=1210	estado=OK	Materia CONTROL DE ACCESOS registrada con clave 225, grupo 062 con nivel 35
+2026-07-15 14:40:55	fila=1211	estado=OK	Materia LABORATORIO DE CONTROL DE ACCESOS registrada con clave 226, grupo 062 con nivel 15
+2026-07-15 14:41:02	fila=1212	estado=OK	Materia OPERACIÓN DE LA SEGURIDAD registrada con clave 228, grupo 062 con nivel 30
+2026-07-15 14:41:09	fila=1213	estado=OK	Materia DISEÑO DE ARQUITECTURAS DE SEGURIDAD INFORM registrada con clave 227, grupo 062 con nivel 30
+2026-07-15 14:41:16	fila=1214	estado=OK	Materia GOBIERNO, RIESGO Y CUMPLIMIENTO registrada con clave 229, grupo 062 con nivel 30
+2026-07-15 14:41:24	fila=1217	estado=OK	Materia LABORATORIO DE CONTROL DE ACCESOS registrada con clave 226, grupo 063 con nivel 21
+2026-07-15 14:41:31	fila=1220	estado=OK	Materia LABORATORIO DE CONTROL DE ACCESOS registrada con clave 226, grupo 064 con nivel 15
+2026-07-15 14:41:38	fila=1223	estado=OK	Materia TEORÍA DE LA MEDIDA registrada con clave 329, grupo 011 con nivel 30
+2026-07-15 14:41:45	fila=1224	estado=OK	Materia GEOMETRÍA DIFERENCIAL registrada con clave 331, grupo 011 con nivel 30
+2026-07-15 14:41:52	fila=1225	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 011 con nivel 5
+2026-07-15 14:42:00	fila=1226	estado=OK	Materia SEMINARIO DE INVESTIGACIÓN registrada con clave 330, grupo 011 con nivel 20
+2026-07-15 14:42:07	fila=1229	estado=OK	Materia SEMINARIO DE INVESTIGACIÓN registrada con clave 330, grupo 012 con nivel 
+2026-07-15 14:42:14	fila=1232	estado=OK	Materia FÍSICA NUCLEAR registrada con clave 442, grupo 021 con nivel 25
+2026-07-15 14:42:21	fila=1233	estado=OK	Materia FÍSICA DEL MEDIO INTERESTELAR registrada con clave 444, grupo 021 con nivel 10
+2026-07-15 14:42:29	fila=1234	estado=OK	Materia FÍSICA INSTRUMENTAL registrada con clave 429, grupo 021 con nivel 30
+2026-07-15 14:42:36	fila=1235	estado=OK	Materia ÓPTICA registrada con clave 428, grupo 021 con nivel 30
+2026-07-15 14:42:43	fila=1236	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 021 con nivel 18
+2026-07-15 14:42:50	fila=1263	estado=OK	Materia FINANZAS CORPORATIVAS registrada con clave 624, grupo 041 con nivel 20
+2026-07-15 14:42:57	fila=1264	estado=OK	Materia ADMINISTRACIÓN DEL RIESGO EMPRESARIAL registrada con clave 625, grupo 041 con nivel 25
+2026-07-15 14:43:04	fila=1265	estado=OK	Materia TEORIA DEL RIESGO registrada con clave 626, grupo 041 con nivel 45
+2026-07-15 14:43:12	fila=1266	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 041 con nivel 28
+2026-07-15 14:43:19	fila=1269	estado=OK	Materia FINANZAS CORPORATIVAS registrada con clave 624, grupo 042 con nivel 20
+2026-07-15 14:43:26	fila=1272	estado=OK	Materia FINANZAS CORPORATIVAS registrada con clave 624, grupo 043 con nivel 24
+2026-07-15 14:43:33	fila=1302	estado=OK	Materia PRUEBAS DE VULNERABILIDADES registrada con clave 230, grupo 061 con nivel 30
+2026-07-15 14:43:41	fila=1303	estado=OK	Materia AUDITORIA DE LA SEGURIDAD DE LA INFORMACIÓN registrada con clave 260, grupo 061 con nivel 30
+2026-07-15 14:43:48	fila=1304	estado=OK	Materia INGENIERIA SOCIAL registrada con clave 261, grupo 061 con nivel 30
+2026-07-15 14:43:55	fila=1305	estado=OK	Materia SEGURIDAD EN INFRAESTRUCTURAS CRÍTICAS registrada con clave 259, grupo 061 con nivel 30
+2026-07-15 14:43:59	fila=1306	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 262 grupo 061 (omitida)
+2026-07-15 14:44:06	fila=1308	estado=OK	Materia CONTINUIDAD DE NEGOCIO Y RECUPERACIÓN DE DESASTRES registrada con clave 232, grupo 061 con nivel 30
+2026-07-15 14:44:13	fila=1309	estado=OK	Materia LABORATORIO DE PRUEBAS DE VULNER registrada con clave 231, grupo 061 con nivel 30
+2026-07-15 14:44:21	fila=1312	estado=OK	Materia LABORATORIO DE PRUEBAS DE VULNER registrada con clave 231, grupo 062 con nivel 21
+2026-07-15 14:44:28	fila=1315	estado=OK	Materia INTRODUCCIÓN A LA GEOMETRÍA ALGE registrada con clave 352, grupo 011 con nivel 20
+2026-07-15 14:44:35	fila=1316	estado=OK	Materia MÉTODOS DE OPTIMIZACIÓN registrada con clave 332, grupo 011 con nivel 20
+2026-07-15 14:44:42	fila=1317	estado=OK	Materia INVESTIGACIÓN EDUCATIVA registrada con clave 354, grupo 011 con nivel 20
+2026-07-15 14:44:50	fila=1318	estado=OK	Materia TÓPICOS DE TOPOLOGÍA registrada con clave 347, grupo 011 con nivel 20
+2026-07-15 14:44:57	fila=1319	estado=OK	Materia TÓPICOS DE ÁLGEBRA ABSTRACTA registrada con clave 345, grupo 011 con nivel 20
+2026-07-15 14:45:04	fila=1320	estado=OK	Materia TALLER PARA EXAMEN DE EGRESO registrada con clave 333, grupo 011 con nivel 20
+2026-07-15 14:45:11	fila=1321	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROF registrada con clave 334, grupo 011 con nivel 20
+2026-07-15 14:45:18	fila=1322	estado=OK	Materia ANÁLISIS FUNCIONAL registrada con clave 343, grupo 011 con nivel 20
+2026-07-15 14:45:25	fila=1328	estado=OK	Materia ASTROFÍSICA A ORDEN DE MAGNITUD registrada con clave 455, grupo 021 con nivel 10
+2026-07-15 14:45:33	fila=1329	estado=OK	Materia MATERIALES NANOESTRUCTURADOS registrada con clave 453, grupo 021 con nivel 10
+2026-07-15 14:45:40	fila=1330	estado=OK	Materia FÍSICA DE PROCESOS ESTOCÁSTICOS registrada con clave 457, grupo 021 con nivel 10
+2026-07-15 14:45:47	fila=1331	estado=OK	Materia APLICACIONES EN NANOCIENCIA Y NANOTECNOLOGÍA registrada con clave 463, grupo 021 con nivel 10
+2026-07-15 14:45:54	fila=1332	estado=OK	Materia QUÍMICA COMPUTACIONAL registrada con clave 449, grupo 021 con nivel 10
+2026-07-15 14:46:02	fila=1333	estado=OK	Materia FÍSICA DEL SISTEMA SOLAR registrada con clave 454, grupo 021 con nivel 10
+2026-07-15 14:46:09	fila=1334	estado=OK	Materia GEOMETRÍA DIFERENCIAL: SUPERFICIES registrada con clave 450, grupo 021 con nivel 10
+2026-07-15 14:46:16	fila=1335	estado=OK	Materia FIBRAS ÓPTICAS Y GUÍAS DE ONDAS registrada con clave 451, grupo 021 con nivel 10
+2026-07-15 14:46:23	fila=1336	estado=OK	Materia RADIOASTRONOMÍA GENERAL registrada con clave 447, grupo 021 con nivel 10
+2026-07-15 14:46:30	fila=1337	estado=OK	Materia FUNDAMENTOS DE FÍSICA ESPACIAL registrada con clave 460, grupo 021 con nivel 10
+2026-07-15 14:46:37	fila=1338	estado=OK	Materia COMPUTACIÓN CUÁNTICA registrada con clave 459, grupo 021 con nivel 10
+2026-07-15 14:46:45	fila=1339	estado=OK	Materia FÍSICA MÉDICA registrada con clave 458, grupo 021 con nivel 15
+2026-07-15 14:46:52	fila=1340	estado=OK	Materia SEMINARIO DE FÍSICA registrada con clave 448, grupo 021 con nivel 10
+2026-07-15 14:46:59	fila=1341	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROFESIONAL registrada con clave 334, grupo 021 con nivel 10
+2026-07-15 14:47:06	fila=1342	estado=OK	Materia ESTRUCTURA Y EVOLUCIÓN ESTELAR registrada con clave 446, grupo 021 con nivel 10
+2026-07-15 14:47:14	fila=1345	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROFESIONAL registrada con clave 334, grupo 022 con nivel 10
+2026-07-15 14:47:21	fila=1365	estado=OK	Materia TEORÍA DE JUEGOS registrada con clave 340, grupo 041 con nivel 20
+2026-07-15 14:47:28	fila=1366	estado=OK	Materia AUDITORIA ACTUARIAL registrada con clave 639, grupo 041 con nivel 20
+2026-07-15 14:47:35	fila=1367	estado=OK	Materia RIESGOS FINANCIEROS registrada con clave 641, grupo 041 con nivel 20
+2026-07-15 14:47:42	fila=1368	estado=OK	Materia TEORÍA DEL COMPORTAMIENTO  registrada con clave 637, grupo 041 con nivel 20
+2026-07-15 14:47:50	fila=1369	estado=OK	Materia ADMINISTRACIÓN DEL RIESGO EMPRESARIAL APLICADA registrada con clave 628, grupo 041 con nivel 50
+2026-07-15 14:47:57	fila=1370	estado=OK	Materia ADMINISTRACION ACTUARIAL registrada con clave 627, grupo 041 con nivel 50
+2026-07-15 14:48:03	fila=1371	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 629 grupo 041 (omitida)
+2026-07-15 14:48:10	fila=1372	estado=OK	Materia INTELIGENCIA DE NEGOCIOS registrada con clave 638, grupo 041 con nivel 20
+2026-07-15 14:48:18	fila=1405	estado=OK	Materia INTELIGENCIA CENTRALIZADA CONTRA AMENAZAS registrada con clave 269, grupo 061 con nivel 30
+2026-07-15 14:48:25	fila=1407	estado=OK	Materia EQUIPO DE RESPUESTA A INCIDENTES registrada con clave 267, grupo 061 con nivel 30
+2026-07-15 14:48:32	fila=1408	estado=OK	Materia LEYES, INVESTIGACIÓN Y ÉTICA DE LA SEGURIDAD registrada con clave 270, grupo 061 con nivel 15
+2026-07-15 14:48:39	fila=1412	estado=OK	Materia CÓMPUTO FORENSE registrada con clave 233, grupo 061 con nivel 30
+2026-07-15 14:48:47	fila=1413	estado=OK	Materia COMPUTO FORENSE PARA ABOGADOS registrada con clave 266, grupo 061 con nivel 30
+2026-07-15 14:48:54	fila=1415	estado=OK	Materia GESTIÓN DE INCIDENTES DE SEGURIDAD INFORMÁTICA registrada con clave 234, grupo 061 con nivel 30
+2026-07-15 14:49:01	fila=1416	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 061 con nivel 29
+2026-07-15 14:49:08	fila=1438	estado=OK	Materia SEMINARIO DE INVESTIGACIÓN registrada con clave 464, grupo 021 con nivel 15
+2026-07-15 14:49:15	fila=1441	estado=OK	Materia SEMINARIO DE INVESTIGACIÓN registrada con clave 464, grupo 022 con nivel 25
+2026-07-15 14:49:23	fila=1447	estado=OK	Materia SEMINARIO DE INVESTIGACIÓN registrada con clave 642, grupo 041 con nivel 20
+2026-07-15 14:49:30	fila=1451	estado=OK	Materia ESTANCIA DE INVESTIGACIÓN registrada con clave 600, grupo 061 con nivel 30
+2026-07-15 15:43:23	fila=89	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 007 grupo L01 (omitida)
+2026-07-15 15:43:27	fila=90	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 008 grupo L01 (omitida)
+2026-07-15 15:43:34	fila=93	estado=OK	Materia ALGEBRA registrada con clave 301, grupo V01 con nivel 35
+2026-07-15 15:43:38	fila=94	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 303 grupo V01 (omitida)
+2026-07-15 15:43:46	fila=95	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo V01 con nivel 35
+2026-07-15 15:43:53	fila=96	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo V01 con nivel 35
+2026-07-15 15:44:00	fila=97	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo V01 con nivel 40
+2026-07-15 15:44:07	fila=98	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo V01 con nivel 40
+2026-07-15 15:44:14	fila=101	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo V02 con nivel 35
+2026-07-15 15:44:21	fila=102	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo V02 con nivel 35
+2026-07-15 15:44:28	fila=103	estado=OK	Materia ALGEBRA registrada con clave 301, grupo V02 con nivel 35
+2026-07-15 15:44:35	fila=104	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo V02 con nivel 35
+2026-07-15 15:44:42	fila=105	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo V02 con nivel 40
+2026-07-15 15:44:49	fila=106	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo V02 con nivel 40
+2026-07-15 15:44:57	fila=109	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo V03 con nivel 30
+2026-07-15 15:45:04	fila=110	estado=OK	Materia ALGEBRA registrada con clave 301, grupo V03 con nivel 35
+2026-07-15 15:45:11	fila=111	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo V03 con nivel 35
+2026-07-15 15:45:14	fila=114	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 301 grupo W01 (omitida)
+2026-07-15 15:45:18	fila=115	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 179 grupo W01 (omitida)
+2026-07-15 15:45:22	fila=116	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 302 grupo W01 (omitida)
+2026-07-15 15:45:26	fila=117	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 303 grupo W01 (omitida)
+2026-07-15 15:45:26	fila=117	estado=EXCEPCION	FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-15 15:56:07	fila=114	estado=SECCION_NO_ENCONTRADA	No se encontro una seccion en pantalla
+2026-07-15 15:57:02	fila=114	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 301 grupo W01 (omitida)
+2026-07-15 15:57:07	fila=115	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 179 grupo W01 (omitida)
+2026-07-15 15:57:13	fila=116	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 302 grupo W01 (omitida)
+2026-07-15 15:57:17	fila=117	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 303 grupo W01 (omitida)
+2026-07-15 15:57:18	fila=118	estado=EXCEPCION	FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-15 15:58:16	fila=114	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 301 grupo W01 (omitida)
+2026-07-15 15:58:17	fila=115	estado=EXCEPCION	FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-15 16:05:17	fila=114	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 301 grupo W01 (omitida)
+2026-07-15 16:05:18	fila=114	estado=EXCEPCION	FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-15 16:05:59	fila=114	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 301 grupo W01 (omitida)
+2026-07-15 16:06:00	fila=114	estado=EXCEPCION	FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-15 16:10:13	fila=114	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 301 grupo W01 (omitida)
+2026-07-15 16:10:14	fila=114	estado=EXCEPCION	FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-15 16:12:42	fila=114	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 301 grupo W01 (omitida)
+2026-07-15 16:12:49	fila=115	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 179 grupo W01 (omitida)
+2026-07-15 16:12:55	fila=116	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 302 grupo W01 (omitida)
+2026-07-15 16:13:02	fila=117	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 303 grupo W01 (omitida)
+2026-07-15 16:13:09	fila=118	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 007 grupo W11 (omitida)
+2026-07-15 16:13:15	fila=119	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 008 grupo W11 (omitida)
+2026-07-15 16:13:22	fila=120	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 007 grupo W21 (omitida)
+2026-07-15 16:13:29	fila=121	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 008 grupo W21 (omitida)
+2026-07-15 16:13:40	fila=124	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y01 con nivel 45
+2026-07-15 16:13:49	fila=125	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y01 con nivel 45
+2026-07-15 16:13:51	fila=126	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y01 (omitida)
+2026-07-15 16:14:02	fila=127	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y01 con nivel 45
+2026-07-15 16:14:11	fila=128	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y01 con nivel 45
+2026-07-15 16:14:20	fila=129	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y21 con nivel 15
+2026-07-15 16:14:29	fila=130	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y21 con nivel 15
+2026-07-15 16:14:37	fila=131	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y31 con nivel 15
+2026-07-15 16:14:46	fila=132	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y31 con nivel 15
+2026-07-15 16:14:55	fila=133	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y41 con nivel 15
+2026-07-15 16:15:03	fila=134	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y41 con nivel 15
+2026-07-15 16:15:12	fila=137	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y02 con nivel 45
+2026-07-15 16:15:21	fila=138	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y02 con nivel 45
+2026-07-15 16:15:24	fila=139	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y02 (omitida)
+2026-07-15 16:15:35	fila=140	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y02 con nivel 45
+2026-07-15 16:15:43	fila=141	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y02 con nivel 45
+2026-07-15 16:15:52	fila=142	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y22 con nivel 15
+2026-07-15 16:16:01	fila=143	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y22 con nivel 15
+2026-07-15 16:16:10	fila=144	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y32 con nivel 15
+2026-07-15 16:16:18	fila=145	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y32 con nivel 15
+2026-07-15 16:16:27	fila=146	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y42 con nivel 15
+2026-07-15 16:16:36	fila=147	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y42 con nivel 15
+2026-07-15 16:16:45	fila=150	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y03 con nivel 45
+2026-07-15 16:16:53	fila=151	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y03 con nivel 45
+2026-07-15 16:16:56	fila=152	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y03 (omitida)
+2026-07-15 16:17:07	fila=153	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y03 con nivel 45
+2026-07-15 16:17:16	fila=154	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y03 con nivel 45
+2026-07-15 16:17:25	fila=155	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y23 con nivel 15
+2026-07-15 16:17:33	fila=156	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y23 con nivel 15
+2026-07-15 16:17:42	fila=157	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y33 con nivel 15
+2026-07-15 16:17:51	fila=158	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y33 con nivel 15
+2026-07-15 16:18:00	fila=159	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y43 con nivel 15
+2026-07-15 16:18:08	fila=160	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y43 con nivel 15
+2026-07-15 16:18:17	fila=163	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y07 con nivel 45
+2026-07-15 16:18:26	fila=164	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y07 con nivel 45
+2026-07-15 16:18:28	fila=165	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y07 (omitida)
+2026-07-15 16:18:40	fila=166	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y07 con nivel 45
+2026-07-15 16:18:48	fila=167	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y07 con nivel 45
+2026-07-15 16:18:57	fila=168	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y27 con nivel 15
+2026-07-15 16:19:06	fila=169	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y27 con nivel 15
+2026-07-15 16:19:14	fila=170	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y37 con nivel 15
+2026-07-15 16:19:23	fila=171	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y37 con nivel 15
+2026-07-15 16:19:32	fila=172	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y47 con nivel 15
+2026-07-15 16:19:41	fila=173	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y47 con nivel 15
+2026-07-15 16:19:49	fila=254	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y04 con nivel 45
+2026-07-15 16:19:58	fila=255	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y04 con nivel 45
+2026-07-15 16:20:01	fila=256	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y04 (omitida)
+2026-07-15 16:20:12	fila=257	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y04 con nivel 45
+2026-07-15 16:20:21	fila=258	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y04 con nivel 45
+2026-07-15 16:20:30	fila=259	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y24 con nivel 15
+2026-07-15 16:20:38	fila=260	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y24 con nivel 15
+2026-07-15 16:20:47	fila=261	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y34 con nivel 15
+2026-07-15 16:20:56	fila=262	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y34 con nivel 15
+2026-07-15 16:21:04	fila=263	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y44 con nivel 15
+2026-07-15 16:21:13	fila=264	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y44 con nivel 15
+2026-07-15 16:21:22	fila=267	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y05 con nivel 45
+2026-07-15 16:21:31	fila=268	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y05 con nivel 45
+2026-07-15 16:21:33	fila=269	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y05 (omitida)
+2026-07-15 16:21:44	fila=270	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y05 con nivel 45
+2026-07-15 16:21:53	fila=271	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y05 con nivel 45
+2026-07-15 16:22:02	fila=272	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y25 con nivel 15
+2026-07-15 16:22:11	fila=273	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y25 con nivel 15
+2026-07-15 16:22:19	fila=274	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y35 con nivel 15
+2026-07-15 16:22:28	fila=275	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y35 con nivel 15
+2026-07-15 16:22:37	fila=276	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y45 con nivel 15
+2026-07-15 16:22:45	fila=277	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y45 con nivel 15
+2026-07-15 16:22:54	fila=280	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y06 con nivel 45
+2026-07-15 16:23:03	fila=281	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y06 con nivel 45
+2026-07-15 16:23:06	fila=282	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y06 (omitida)
+2026-07-15 16:23:17	fila=283	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y06 con nivel 45
+2026-07-15 16:23:25	fila=284	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y06 con nivel 45
+2026-07-15 16:23:34	fila=285	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y26 con nivel 15
+2026-07-15 16:23:43	fila=286	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y26 con nivel 15
+2026-07-15 16:23:51	fila=287	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y36 con nivel 15
+2026-07-15 16:24:00	fila=288	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y36 con nivel 15
+2026-07-15 16:24:09	fila=289	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y46 con nivel 15
+2026-07-15 16:24:18	fila=290	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y46 con nivel 15
+2026-07-15 16:24:26	fila=293	estado=OK	Materia GEOMETRIA ANALITICA registrada con clave 303, grupo Y08 con nivel 45
+2026-07-15 16:24:35	fila=294	estado=OK	Materia METODOLOGIA DE LA PROGRAMACION registrada con clave 179, grupo Y08 con nivel 45
+2026-07-15 16:24:38	fila=295	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 001 grupo Y08 (omitida)
+2026-07-15 16:24:49	fila=296	estado=OK	Materia ALGEBRA registrada con clave 301, grupo Y08 con nivel 45
+2026-07-15 16:24:58	fila=297	estado=OK	Materia CALCULO DIFERENCIAL registrada con clave 302, grupo Y08 con nivel 45
+2026-07-15 16:25:06	fila=298	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y28 con nivel 15
+2026-07-15 16:25:15	fila=299	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y28 con nivel 15
+2026-07-15 16:25:24	fila=300	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y38 con nivel 15
+2026-07-15 16:25:32	fila=301	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y38 con nivel 15
+2026-07-15 16:25:41	fila=302	estado=OK	Materia RESPONSABILIDAD SOCIAL registrada con clave 008, grupo Y48 con nivel 15
+2026-07-15 16:25:50	fila=303	estado=OK	Materia LIDERAZGO, EMPRENDIMIENTO E INNOVACION registrada con clave 007, grupo Y48 con nivel 15
+2026-07-15 16:25:54	fila=463	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 307 grupo W51 (omitida)
+2026-07-15 16:26:01	fila=464	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 304 grupo W51 (omitida)
+2026-07-15 16:26:08	fila=465	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 305 grupo W51 (omitida)
+2026-07-15 16:26:14	fila=466	estado=ERROR	SIASE: materia no existe / no existe en grupos - materia 306 grupo W51 (omitida)
+2026-07-15 16:26:25	fila=469	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y51 con nivel 30
+2026-07-15 16:26:34	fila=470	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 304, grupo Y51 con nivel 40
+2026-07-15 16:26:43	fila=471	estado=OK	Materia CALCULO INTEGRAL registrada con clave 305, grupo Y51 con nivel 40
+2026-07-15 16:26:52	fila=472	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y51 con nivel 24
+2026-07-15 16:27:00	fila=473	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y51 con nivel 15
+2026-07-15 16:27:09	fila=474	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y51 con nivel 15
+2026-07-15 16:27:18	fila=475	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y51 con nivel 15
+2026-07-15 16:27:26	fila=478	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y52 con nivel 30
+2026-07-15 16:27:35	fila=479	estado=OK	Materia CALCULO INTEGRAL registrada con clave 305, grupo Y52 con nivel 40
+2026-07-15 16:27:44	fila=480	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 304, grupo Y52 con nivel 40
+2026-07-15 16:27:53	fila=481	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y52 con nivel 21
+2026-07-15 16:28:01	fila=482	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y52 con nivel 15
+2026-07-15 16:28:10	fila=483	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y52 con nivel 15
+2026-07-15 16:28:19	fila=484	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y52 con nivel 15
+2026-07-15 16:28:27	fila=487	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y53 con nivel 15
+2026-07-15 16:28:36	fila=488	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y53 con nivel 30
+2026-07-15 16:28:45	fila=489	estado=OK	Materia CALCULO INTEGRAL registrada con clave 305, grupo Y53 con nivel 40
+2026-07-15 16:28:53	fila=490	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y53 con nivel 30
+2026-07-15 16:29:02	fila=491	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 304, grupo Y53 con nivel 35
+2026-07-15 16:29:10	fila=492	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y53 con nivel 15
+2026-07-15 16:29:19	fila=493	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y53 con nivel 15
+2026-07-15 16:29:28	fila=496	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y54 con nivel 30
+2026-07-15 16:29:36	fila=497	estado=OK	Materia CALCULO INTEGRAL registrada con clave 305, grupo Y54 con nivel 40
+2026-07-15 16:29:45	fila=498	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y54 con nivel 20
+2026-07-15 16:29:54	fila=499	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 304, grupo Y54 con nivel 40
+2026-07-15 16:30:02	fila=500	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y54 con nivel 15
+2026-07-15 16:30:11	fila=501	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y54 con nivel 15
+2026-07-15 16:30:20	fila=502	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y54 con nivel 15
+2026-07-15 16:30:28	fila=505	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y55 con nivel 30
+2026-07-15 16:30:37	fila=506	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y55 con nivel 30
+2026-07-15 16:30:46	fila=507	estado=OK	Materia CALCULO INTEGRAL registrada con clave 305, grupo Y55 con nivel 40
+2026-07-15 16:30:54	fila=508	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 304, grupo Y55 con nivel 40
+2026-07-15 16:31:03	fila=509	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y55 con nivel 15
+2026-07-15 16:31:11	fila=510	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y55 con nivel 15
+2026-07-15 16:31:20	fila=511	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y55 con nivel 15
+2026-07-15 16:31:29	fila=514	estado=OK	Materia CALCULO INTEGRAL registrada con clave 305, grupo Y56 con nivel 25
+2026-07-15 16:31:37	fila=515	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y56 con nivel 20
+2026-07-15 16:31:46	fila=516	estado=OK	Materia TOPICOS DE ALGEBRA registrada con clave 304, grupo Y56 con nivel 35
+2026-07-15 16:31:55	fila=517	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y56 con nivel 15
+2026-07-15 16:32:03	fila=518	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y56 con nivel 20
+2026-07-15 16:32:12	fila=519	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y56 con nivel 15
+2026-07-15 16:32:21	fila=520	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y56 con nivel 15
+2026-07-15 16:32:29	fila=523	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y57 con nivel 30
+2026-07-15 16:32:38	fila=524	estado=OK	Materia CALCULO INTEGRAL registrada con clave 305, grupo Y57 con nivel 40
+2026-07-15 16:32:47	fila=525	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y57 con nivel 24
+2026-07-15 16:32:55	fila=526	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y57 con nivel 15
+2026-07-15 16:33:04	fila=527	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y57 con nivel 15
+2026-07-15 16:33:13	fila=528	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y57 con nivel 15
+2026-07-15 16:33:21	fila=531	estado=OK	Materia PROGRAMACION BASICA registrada con clave 307, grupo Y58 con nivel 30
+2026-07-15 16:33:30	fila=532	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y58 con nivel 15
+2026-07-15 16:33:39	fila=533	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y58 con nivel 15
+2026-07-15 16:33:47	fila=534	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y58 con nivel 30
+2026-07-15 16:33:56	fila=535	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y58 con nivel 15
+2026-07-15 16:34:05	fila=538	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y59 con nivel 15
+2026-07-15 16:34:13	fila=539	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y59 con nivel 30
+2026-07-15 16:34:22	fila=540	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y59 con nivel 15
+2026-07-15 16:34:31	fila=541	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y59 con nivel 15
+2026-07-15 16:34:39	fila=544	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y60 con nivel 15
+2026-07-15 16:34:48	fila=545	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y60 con nivel 30
+2026-07-15 16:34:57	fila=546	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y60 con nivel 15
+2026-07-15 16:35:05	fila=547	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y60 con nivel 15
+2026-07-15 16:35:14	fila=550	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y61 con nivel 5
+2026-07-15 16:35:23	fila=551	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y61 con nivel 15
+2026-07-15 16:35:31	fila=552	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y61 con nivel 15
+2026-07-15 16:35:40	fila=553	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y61 con nivel 15
+2026-07-15 16:35:49	fila=556	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y62 con nivel 15
+2026-07-15 16:35:57	fila=557	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y62 con nivel 30
+2026-07-15 16:36:06	fila=558	estado=OK	Materia ETICA, TRANSPARENCIA Y CULTURA registrada con clave 038, grupo Y62 con nivel 15
+2026-07-15 16:36:15	fila=559	estado=OK	Materia IGUALDAD DE GENERO, DIVERSIDAD registrada con clave 039, grupo Y62 con nivel 15
+2026-07-15 16:36:23	fila=562	estado=OK	Materia MECANICA TRASLACIONAL Y ROTACION registrada con clave 306, grupo Y63 con nivel 25
+2026-07-15 16:36:32	fila=563	estado=OK	Materia CULTURA DE PAZ Y DERECHO HUMANO registrada con clave 045, grupo Y63 con nivel 15
+2026-07-15 16:36:41	fila=590	estado=OK	Materia ALGEBRA LINEAL registrada con clave 309, grupo 031 con nivel 35
+2026-07-15 16:36:49	fila=591	estado=OK	Materia MATEMATICAS DISCRETAS registrada con clave 308, grupo 031 con nivel 35
+2026-07-15 16:36:58	fila=592	estado=OK	Materia PROGRAMACION ESTRUCTURADA registrada con clave 311, grupo 031 con nivel 35
+2026-07-15 16:37:06	fila=593	estado=OK	Materia FUNDAMENTOS DE SISTEMAS OPERATIVOS registrada con clave 310, grupo 031 con nivel 35
+2026-07-15 16:37:15	fila=594	estado=OK	Materia LABORATORIO DE FISICA PARA COMPUTACION registrada con clave 314, grupo 031 con nivel 15
+2026-07-15 16:37:24	fila=595	estado=OK	Materia FISICA PARA COMPUTACION registrada con clave 313, grupo 031 con nivel 35
+2026-07-15 16:37:32	fila=596	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 312, grupo 031 con nivel 15
+2026-07-15 16:37:41	fila=599	estado=OK	Materia LABORATORIO DE FISICA PARA COMPUTACION registrada con clave 314, grupo 032 con nivel 15
+2026-07-15 16:37:50	fila=600	estado=OK	Materia FISICA PARA COMPUTACION registrada con clave 313, grupo 032 con nivel 35
+2026-07-15 16:37:58	fila=601	estado=OK	Materia MATEMATICAS DISCRETAS registrada con clave 308, grupo 032 con nivel 35
+2026-07-15 16:38:07	fila=602	estado=OK	Materia FUNDAMENTOS DE SISTEMAS OPERATIVOS registrada con clave 310, grupo 032 con nivel 35
+2026-07-15 16:38:16	fila=603	estado=OK	Materia ALGEBRA LINEAL registrada con clave 309, grupo 032 con nivel 35
+2026-07-15 16:38:24	fila=604	estado=OK	Materia PROGRAMACION ESTRUCTURADA registrada con clave 311, grupo 032 con nivel 24
+2026-07-15 16:38:33	fila=605	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 312, grupo 032 con nivel 15
+2026-07-15 16:38:42	fila=608	estado=OK	Materia ALGEBRA LINEAL registrada con clave 309, grupo 033 con nivel 30
+2026-07-15 16:38:50	fila=609	estado=OK	Materia LABORATORIO DE FISICA PARA COMPUTACION registrada con clave 314, grupo 033 con nivel 15
+2026-07-15 16:38:59	fila=610	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 312, grupo 033 con nivel 15
+2026-07-15 16:39:08	fila=613	estado=OK	Materia LABORATORIO DE FISICA PARA COMPUTACION registrada con clave 314, grupo 034 con nivel 15
+2026-07-15 16:39:16	fila=614	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 312, grupo 034 con nivel 15
+2026-07-15 16:39:25	fila=617	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 312, grupo 035 con nivel 16
+2026-07-15 16:39:34	fila=655	estado=OK	Materia RELACIONES ESPACIALES PARA VIDEOJUEGOS registrada con clave 502, grupo 051 con nivel 25
+2026-07-15 16:39:42	fila=656	estado=OK	Materia MODELADO ARQUITECTONICO registrada con clave 507, grupo 051 con nivel 20
+2026-07-15 16:39:51	fila=657	estado=OK	Materia FUNDAMENTOS DEL DIBUJO ARTISTICO registrada con clave 504, grupo 051 con nivel 20
+2026-07-15 16:40:00	fila=658	estado=OK	Materia PROGRAMACION ESTRUCTURADA registrada con clave 500, grupo 051 con nivel 20
+2026-07-15 16:40:08	fila=659	estado=OK	Materia PROYECCION DE NEGOCIOS TECNOLOGICOS Y ANIMACIONES registrada con clave 506, grupo 051 con nivel 20
+2026-07-15 16:40:17	fila=660	estado=OK	Materia PRODUCCION MULTIMEDIA registrada con clave 503, grupo 051 con nivel 24
+2026-07-15 16:40:26	fila=661	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 501, grupo 051 con nivel 16
+2026-07-15 16:40:34	fila=662	estado=OK	Materia METODOLOGIAS AGILES registrada con clave 505, grupo 051 con nivel 35
+2026-07-15 16:40:43	fila=665	estado=OK	Materia MODELADO ARQUITECTONICO registrada con clave 507, grupo 052 con nivel 20
+2026-07-15 16:40:52	fila=666	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 501, grupo 052 con nivel 16
+2026-07-15 16:41:00	fila=667	estado=OK	Materia FUNDAMENTOS DEL DIBUJO ARTISTICO registrada con clave 504, grupo 052 con nivel 20
+2026-07-15 16:41:09	fila=668	estado=OK	Materia PROGRAMACION ESTRUCTURADA registrada con clave 500, grupo 052 con nivel 20
+2026-07-15 16:41:18	fila=669	estado=OK	Materia PROYECCION DE NEGOCIOS TECNOLOGICOS Y ANIMACIONES registrada con clave 506, grupo 052 con nivel 20
+2026-07-15 16:41:26	fila=670	estado=OK	Materia PRODUCCION MULTIMEDIA registrada con clave 503, grupo 052 con nivel 24
+2026-07-15 16:41:35	fila=671	estado=OK	Materia RELACIONES ESPACIALES PARA VIDEOJUEGOS registrada con clave 502, grupo 052 con nivel 20
+2026-07-15 16:41:44	fila=674	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 501, grupo 053 con nivel 24
+2026-07-15 16:41:52	fila=677	estado=OK	Materia LABORATORIO DE PROGRAMACION ESTRUCTURADA registrada con clave 501, grupo 054 con nivel 20
+2026-07-15 16:42:01	fila=711	estado=OK	Materia ESTRUCTURA DE DATOS registrada con clave 315, grupo 031 con nivel 35
+2026-07-15 16:42:10	fila=712	estado=OK	Materia TEORIA DE AUTOMATAS registrada con clave 316, grupo 031 con nivel 35
+2026-07-15 16:42:18	fila=713	estado=OK	Materia TEORIA DE LA INFORMACION registrada con clave 319, grupo 031 con nivel 35
+2026-07-15 16:42:27	fila=714	estado=OK	Materia CIRCUITOS DIGITALES registrada con clave 317, grupo 031 con nivel 30
+2026-07-15 16:42:36	fila=715	estado=OK	Materia LABORATORIO DE FUNDAMENTOS DE REDES registrada con clave 321, grupo 031 con nivel 15
+2026-07-15 16:42:45	fila=716	estado=OK	Materia LABORATORIO DE CIRCUITOS DIGITALES registrada con clave 318, grupo 031 con nivel 15
+2026-07-15 16:42:53	fila=717	estado=OK	Materia FUNDAMENTOS DE REDES registrada con clave 320, grupo 031 con nivel 30
+2026-07-15 16:43:02	fila=720	estado=OK	Materia LABORATORIO DE CIRCUITOS DIGITALES registrada con clave 318, grupo 032 con nivel 15
+2026-07-15 16:43:11	fila=721	estado=OK	Materia TEORIA DE AUTOMATAS registrada con clave 316, grupo 032 con nivel 35
+2026-07-15 16:43:19	fila=722	estado=OK	Materia ESTRUCTURA DE DATOS registrada con clave 315, grupo 032 con nivel 35
+2026-07-15 16:43:28	fila=723	estado=OK	Materia TEORIA DE LA INFORMACION registrada con clave 319, grupo 032 con nivel 30
+2026-07-15 16:43:37	fila=724	estado=OK	Materia LABORATORIO DE FUNDAMENTOS DE REDES registrada con clave 321, grupo 032 con nivel 15
+2026-07-15 16:43:45	fila=725	estado=OK	Materia FUNDAMENTOS DE REDES registrada con clave 320, grupo 032 con nivel 35
+2026-07-15 16:43:54	fila=726	estado=OK	Materia CIRCUITOS DIGITALES registrada con clave 317, grupo 032 con nivel 30
+2026-07-15 16:44:03	fila=729	estado=OK	Materia LABORATORIO DE CIRCUITOS DIGITALES registrada con clave 318, grupo 033 con nivel 15
+2026-07-15 16:44:11	fila=730	estado=OK	Materia LABORATORIO DE FUNDAMENTOS DE REDES registrada con clave 321, grupo 033 con nivel 20
+2026-07-15 16:44:20	fila=733	estado=OK	Materia LABORATORIO DE FUNDAMENTOS DE REDES registrada con clave 321, grupo 034 con nivel 15
+2026-07-15 16:44:29	fila=734	estado=OK	Materia LABORATORIO DE CIRCUITOS DIGITALES registrada con clave 318, grupo 034 con nivel 15
+2026-07-15 16:44:37	fila=737	estado=OK	Materia LABORATORIO DE CIRCUITOS DIGITALES registrada con clave 318, grupo 035 con nivel 15
+2026-07-15 16:44:46	fila=740	estado=OK	Materia LABORATORIO DE CIRCUITOS DIGITALES registrada con clave 318, grupo 036 con nivel 15
+2026-07-15 16:44:55	fila=766	estado=OK	Materia TRANSFORMACIONES GRAFICAS PARA V registrada con clave 509, grupo 051 con nivel 30
+2026-07-15 16:45:04	fila=767	estado=OK	Materia MODELO DE ADMINISTRACION DE DATOS registrada con clave 513, grupo 051 con nivel 40
+2026-07-15 16:45:12	fila=768	estado=OK	Materia PROGRAMACION AVANZADA registrada con clave 508, grupo 051 con nivel 35
+2026-07-15 16:45:21	fila=769	estado=OK	Materia MODELO ORGANICO registrada con clave 549, grupo 051 con nivel 20
+2026-07-15 16:45:29	fila=770	estado=OK	Materia LABORATORIO DE MODELO DE ADMINISTRACION registrada con clave 514, grupo 051 con nivel 21
+2026-07-15 16:45:38	fila=771	estado=OK	Materia INTERFAZ DE PROGRAMACIÓN DE APLIC registrada con clave 550, grupo 051 con nivel 40
+2026-07-15 16:45:47	fila=772	estado=OK	Materia FOTOGRAFIA DIGITAL registrada con clave 512, grupo 051 con nivel 20
+2026-07-15 16:45:56	fila=773	estado=OK	Materia FUNDAMENTOS DE LA ANIMACION registrada con clave 515, grupo 051 con nivel 24
+2026-07-15 16:46:04	fila=774	estado=OK	Materia FUNDAMENTOS DE LOS VIDEOJUEGOS registrada con clave 510, grupo 051 con nivel 24
+2026-07-15 16:46:13	fila=775	estado=OK	Materia TECNOLOGIAS MULTIMEDIAS registrada con clave 511, grupo 051 con nivel 50
+2026-07-15 16:46:22	fila=778	estado=OK	Materia FOTOGRAFIA DIGITAL registrada con clave 512, grupo 052 con nivel 20
+2026-07-15 16:46:31	fila=779	estado=OK	Materia MODELO DE ADMINISTRACION DE DATOS registrada con clave 513, grupo 052 con nivel 40
+2026-07-15 16:46:39	fila=780	estado=OK	Materia FUNDAMENTOS DE LOS VIDEOJUEGOS registrada con clave 510, grupo 052 con nivel 24
+2026-07-15 16:46:48	fila=781	estado=OK	Materia MODELO ORGANICO registrada con clave 549, grupo 052 con nivel 20
+2026-07-15 16:46:57	fila=782	estado=OK	Materia TECNOLOGIAS MULTIMEDIAS registrada con clave 511, grupo 052 con nivel 50
+2026-07-15 16:47:05	fila=783	estado=OK	Materia LABORATORIO DE MODELO DE ADMINISTRACION registrada con clave 514, grupo 052 con nivel 21
+2026-07-15 16:47:14	fila=784	estado=OK	Materia PROGRAMACION AVANZADA registrada con clave 508, grupo 052 con nivel 35
+2026-07-15 16:47:23	fila=785	estado=OK	Materia TRANSFORMACIONES GRAFICAS PARA V registrada con clave 509, grupo 052 con nivel 25
+2026-07-15 16:47:31	fila=786	estado=OK	Materia FUNDAMENTOS DE LA ANIMACION registrada con clave 515, grupo 052 con nivel 24
+2026-07-15 16:47:40	fila=787	estado=OK	Materia INTERFAZ DE PROGRAMACIÓN DE APLIC registrada con clave 550, grupo 052 con nivel 30
+2026-07-15 16:47:49	fila=790	estado=OK	Materia FUNDAMENTOS DE LA ANIMACION registrada con clave 515, grupo 053 con nivel 30
+2026-07-15 16:47:57	fila=791	estado=OK	Materia FOTOGRAFIA DIGITAL registrada con clave 512, grupo 053 con nivel 20
+2026-07-15 16:48:06	fila=792	estado=OK	Materia MODELO DE ADMINISTRACION DE DATOS registrada con clave 513, grupo 053 con nivel 30
+2026-07-15 16:48:15	fila=793	estado=OK	Materia MODELO ORGANICO registrada con clave 549, grupo 053 con nivel 20
+2026-07-15 16:48:24	fila=794	estado=OK	Materia PROGRAMACION AVANZADA registrada con clave 508, grupo 053 con nivel 20
+2026-07-15 16:48:32	fila=795	estado=OK	Materia FUNDAMENTOS DE LOS VIDEOJUEGOS registrada con clave 510, grupo 053 con nivel 24
+2026-07-15 16:48:41	fila=796	estado=OK	Materia LABORATORIO DE MODELO DE ADMINISTRACION registrada con clave 514, grupo 053 con nivel 24
+2026-07-15 16:48:49	fila=797	estado=OK	Materia TECNOLOGIAS MULTIMEDIAS registrada con clave 511, grupo 053 con nivel 15
+2026-07-15 16:48:58	fila=800	estado=OK	Materia MODELO ORGANICO registrada con clave 549, grupo 054 con nivel 20
+2026-07-15 16:49:07	fila=801	estado=OK	Materia FUNDAMENTOS DE LA ANIMACION registrada con clave 515, grupo 054 con nivel 20
+2026-07-15 16:49:16	fila=804	estado=OK	Materia MODELO ORGANICO registrada con clave 549, grupo 055 con nivel 10
+2026-07-15 16:49:24	fila=805	estado=OK	Materia FUNDAMENTOS DE LA ANIMACION registrada con clave 515, grupo 055 con nivel 15
+2026-07-15 16:49:33	fila=852	estado=OK	Materia TEORIA DE LA INFORMACION APLICADA registrada con clave 324, grupo 031 con nivel 35
+2026-07-15 16:49:42	fila=853	estado=OK	Materia PROGRAMACIION ORIENTADA A OBJETOS registrada con clave 326, grupo 031 con nivel 35
+2026-07-15 16:49:50	fila=854	estado=OK	Materia ALGORITMIA Y OPTIMIZACION registrada con clave 325, grupo 031 con nivel 35
+2026-07-15 16:49:59	fila=855	estado=OK	Materia BASE DE DATOS registrada con clave 322, grupo 031 con nivel 35
+2026-07-15 16:50:08	fila=856	estado=OK	Materia ANALISIS NUMERICO PARA PROGRAMACION registrada con clave 328, grupo 031 con nivel 35
+2026-07-15 16:50:16	fila=857	estado=OK	Materia LABORATORIO DE PROGRAMACION ORIENTADA A OBJETOS registrada con clave 327, grupo 031 con nivel 30
+2026-07-15 16:50:25	fila=858	estado=OK	Materia LABORATORIO DE BASE DE DATOS registrada con clave 323, grupo 031 con nivel 30
+2026-07-15 16:50:34	fila=861	estado=OK	Materia BASE DE DATOS registrada con clave 322, grupo 032 con nivel 35
+2026-07-15 16:50:42	fila=862	estado=OK	Materia ALGORITMIA Y OPTIMIZACION registrada con clave 325, grupo 032 con nivel 35
+2026-07-15 16:50:51	fila=863	estado=OK	Materia PROGRAMACIION ORIENTADA A OBJETOS registrada con clave 326, grupo 032 con nivel 35
+2026-07-15 16:51:00	fila=864	estado=OK	Materia TEORIA DE LA INFORMACION APLICADA registrada con clave 324, grupo 032 con nivel 35
+2026-07-15 16:51:08	fila=865	estado=OK	Materia ANALISIS NUMERICO PARA PROGRAMACION registrada con clave 328, grupo 032 con nivel 35
+2026-07-15 16:51:17	fila=866	estado=OK	Materia LABORATORIO DE PROGRAMACION ORIENTADA A OBJETOS registrada con clave 327, grupo 032 con nivel 30
+2026-07-15 16:51:26	fila=867	estado=OK	Materia LABORATORIO DE BASE DE DATOS registrada con clave 323, grupo 032 con nivel 30
+2026-07-15 16:51:34	fila=870	estado=OK	Materia LABORATORIO DE BASE DE DATOS registrada con clave 323, grupo 033 con nivel 30
+2026-07-15 16:51:43	fila=871	estado=OK	Materia LABORATORIO DE PROGRAMACION ORIENTADA A OBJETOS registrada con clave 327, grupo 033 con nivel 30
+2026-07-15 16:51:52	fila=874	estado=OK	Materia LABORATORIO DE BASE DE DATOS registrada con clave 323, grupo 034 con nivel 30
+2026-07-15 16:52:00	fila=899	estado=OK	Materia Iluminación y audio registrada con clave 519, grupo 051 con nivel 24
+2026-07-15 16:52:09	fila=900	estado=OK	Materia Producción de guiones registrada con clave 518, grupo 051 con nivel 30
+2026-07-15 16:52:18	fila=901	estado=OK	Materia Lógica digital registrada con clave 517, grupo 051 con nivel 24
+2026-07-15 16:52:26	fila=902	estado=OK	Materia Interfaz y experiencia de usuario registrada con clave 516, grupo 051 con nivel 40
+2026-07-15 16:52:35	fila=903	estado=OK	Materia Laboratorio de programación orientada a objetos registrada con clave 521, grupo 051 con nivel 24
+2026-07-15 16:52:44	fila=904	estado=OK	Materia Modelado de alto polinaje registrada con clave 551, grupo 051 con nivel 30
+2026-07-15 16:52:52	fila=905	estado=OK	Materia Programación orientada a objetos registrada con clave 520, grupo 051 con nivel 26
+2026-07-15 16:53:01	fila=906	estado=OK	Materia Programación de sistemas móviles I registrada con clave 553, grupo 051 con nivel 20
+2026-07-15 16:53:10	fila=907	estado=OK	Materia Programación de entornos bidimensionales registrada con clave 522, grupo 051 con nivel 24
+2026-07-15 16:53:18	fila=908	estado=OK	Materia Preproducción para series animadas registrada con clave 552, grupo 051 con nivel 50
+2026-07-15 16:53:27	fila=911	estado=OK	Materia Programación de entornos bidimensionales registrada con clave 522, grupo 052 con nivel 24
+2026-07-15 16:53:36	fila=912	estado=OK	Materia Programación orientada a objetos registrada con clave 520, grupo 052 con nivel 26
+2026-07-15 16:53:44	fila=913	estado=OK	Materia Iluminación y audio registrada con clave 519, grupo 052 con nivel 24
+2026-07-15 16:53:53	fila=914	estado=OK	Materia Laboratorio de programación orientada a objetos registrada con clave 521, grupo 052 con nivel 24
+2026-07-15 16:54:02	fila=915	estado=OK	Materia Lógica digital registrada con clave 517, grupo 052 con nivel 24
+2026-07-15 16:54:11	fila=916	estado=OK	Materia Interfaz y experiencia de usuario registrada con clave 516, grupo 052 con nivel 40
+2026-07-15 16:54:19	fila=917	estado=OK	Materia Preproducción para series animadas registrada con clave 552, grupo 052 con nivel 30
+2026-07-15 16:54:28	fila=918	estado=OK	Materia Modelado de alto polinaje registrada con clave 551, grupo 052 con nivel 30
+2026-07-15 16:54:37	fila=919	estado=OK	Materia Producción de guiones registrada con clave 518, grupo 052 con nivel 50
+2026-07-15 16:54:45	fila=922	estado=OK	Materia Interfaz y experiencia de usuario registrada con clave 516, grupo 053 con nivel 40
+2026-07-15 16:54:54	fila=923	estado=OK	Materia Preproducción para series animadas registrada con clave 552, grupo 053 con nivel 15
+2026-07-15 16:55:03	fila=924	estado=OK	Materia Iluminación y audio registrada con clave 519, grupo 053 con nivel 24
+2026-07-15 16:55:12	fila=925	estado=OK	Materia Producción de guiones registrada con clave 518, grupo 053 con nivel 50
+2026-07-15 16:55:20	fila=926	estado=OK	Materia Programación de entornos bidimensionales registrada con clave 522, grupo 053 con nivel 24
+2026-07-15 16:55:29	fila=927	estado=OK	Materia Lógica digital registrada con clave 517, grupo 053 con nivel 24
+2026-07-15 16:55:38	fila=928	estado=OK	Materia Modelado de alto polinaje registrada con clave 551, grupo 053 con nivel 15
+2026-07-15 16:55:46	fila=929	estado=OK	Materia Laboratorio de programación orientada a objetos registrada con clave 521, grupo 053 con nivel 24
+2026-07-15 16:55:55	fila=930	estado=OK	Materia Programación orientada a objetos registrada con clave 520, grupo 053 con nivel 26
+2026-07-15 16:56:04	fila=933	estado=OK	Materia Interfaz y experiencia de usuario registrada con clave 516, grupo 054 con nivel 42
+2026-07-15 16:56:12	fila=934	estado=OK	Materia Lógica digital registrada con clave 517, grupo 054 con nivel 24
+2026-07-15 16:56:21	fila=987	estado=OK	Materia SISTEMAS ELECTRÓNICOS registrada con clave 352, grupo 031 con nivel 35
+2026-07-15 16:56:30	fila=988	estado=OK	Materia PROGRAMACION LINEAL registrada con clave 329, grupo 031 con nivel 40
+2026-07-15 16:56:38	fila=989	estado=OK	Materia FUNDAMENTOS DE ADMINISTRACION registrada con clave 349, grupo 031 con nivel 35
+2026-07-15 16:56:47	fila=990	estado=OK	Materia INGLES PARA TECNOLOGIAS registrada con clave 331, grupo 031 con nivel 35
+2026-07-15 16:56:56	fila=991	estado=OK	Materia INTELIGENCIA ARTIFICIAL registrada con clave 332, grupo 031 con nivel 35
+2026-07-15 16:57:04	fila=992	estado=OK	Materia COMUNICACIÓN DE REDES LOCALES registrada con clave 355, grupo 031 con nivel 35
+2026-07-15 16:57:13	fila=993	estado=OK	Materia ARQITECTURA COMPUTACIONAL registrada con clave 330, grupo 031 con nivel 35
+2026-07-15 16:57:22	fila=994	estado=OK	Materia APLICACIONES MÓVILES registrada con clave 351, grupo 031 con nivel 35
+2026-07-15 16:57:30	fila=997	estado=OK	Materia INGLES PARA TECNOLOGIAS registrada con clave 331, grupo 032 con nivel 35
+2026-07-15 16:57:39	fila=998	estado=OK	Materia INTELIGENCIA ARTIFICIAL registrada con clave 332, grupo 032 con nivel 35
+2026-07-15 16:57:48	fila=999	estado=OK	Materia ARQITECTURA COMPUTACIONAL registrada con clave 330, grupo 032 con nivel 35
+2026-07-15 16:57:56	fila=1000	estado=OK	Materia COMUNICACIÓN DE REDES LOCALES registrada con clave 355, grupo 032 con nivel 20
+2026-07-15 16:58:05	fila=1003	estado=OK	Materia INGLES PARA TECNOLOGIAS registrada con clave 331, grupo 033 con nivel 30
+2026-07-15 16:58:14	fila=1020	estado=OK	Materia MODELADO TRIDIMENSIONAL registrada con clave 558, grupo 051 con nivel 45
+2026-07-15 16:58:22	fila=1021	estado=OK	Materia PROGRAMACIÓN DE SISTEMAS MOVILES II registrada con clave 556, grupo 051 con nivel 15
+2026-07-15 16:58:31	fila=1022	estado=OK	Materia PROGRAMACIÓN EN ENTORNOS TRIDIMENSIONALES registrada con clave 527, grupo 051 con nivel 20
+2026-07-15 16:58:40	fila=1023	estado=OK	Materia DISEÑO DE PERSONAJES PARA ANIMACIÓN registrada con clave 555, grupo 051 con nivel 15
+2026-07-15 16:58:48	fila=1024	estado=OK	Materia LABORATORIO DE REDES COMPUTACIONALES registrada con clave 525, grupo 051 con nivel 20
+2026-07-15 16:58:57	fila=1025	estado=OK	Materia REDES COMPUTACIONALES registrada con clave 524, grupo 051 con nivel 25
+2026-07-15 16:59:05	fila=1026	estado=OK	Materia DISEÑO DE HÁPTICOS registrada con clave 523, grupo 051 con nivel 35
+2026-07-15 16:59:14	fila=1027	estado=OK	Materia ESQUELETOS DE PERSONAJES registrada con clave 554, grupo 051 con nivel 24
+2026-07-15 16:59:23	fila=1028	estado=OK	Materia FUNDAMENTOS Y PRODUCCIÓN CINEMATOGRÁFICA registrada con clave 526, grupo 051 con nivel 45
+2026-07-15 16:59:31	fila=1029	estado=OK	Materia CONTROL DE CALIDAD EN SOFTWARE registrada con clave 557, grupo 051 con nivel 15
+2026-07-15 16:59:40	fila=1030	estado=OK	Materia ESCENARIOS DE VIDEOJUEGOS registrada con clave 528, grupo 051 con nivel 24
+2026-07-15 16:59:49	fila=1031	estado=OK	Materia ILUSTRACIÓN DIGITAL registrada con clave 559, grupo 051 con nivel 15
+2026-07-15 16:59:58	fila=1034	estado=OK	Materia LABORATORIO DE REDES COMPUTACIONALES registrada con clave 525, grupo 052 con nivel 45
+2026-07-15 17:00:06	fila=1035	estado=OK	Materia DISEÑO DE HÁPTICOS registrada con clave 523, grupo 052 con nivel 30
+2026-07-15 17:00:15	fila=1036	estado=OK	Materia FUNDAMENTOS Y PRODUCCIÓN CINEMATOGRÁFICA registrada con clave 526, grupo 052 con nivel 45
+2026-07-15 17:00:24	fila=1037	estado=OK	Materia REDES COMPUTACIONALES registrada con clave 524, grupo 052 con nivel 35
+2026-07-15 17:00:32	fila=1038	estado=OK	Materia PROGRAMACIÓN EN ENTORNOS TRIDIMENSIONALES registrada con clave 527, grupo 052 con nivel 24
+2026-07-15 17:00:41	fila=1039	estado=OK	Materia ESCENARIOS DE VIDEOJUEGOS registrada con clave 528, grupo 052 con nivel 24
+2026-07-15 17:00:50	fila=1042	estado=OK	Materia FUNDAMENTOS Y PRODUCCIÓN CINEMATOGRÁFICA registrada con clave 526, grupo 053 con nivel 45
+2026-07-15 17:00:58	fila=1043	estado=OK	Materia ESCENARIOS DE VIDEOJUEGOS registrada con clave 528, grupo 053 con nivel 24
+2026-07-15 17:01:07	fila=1046	estado=OK	Materia ESCENARIOS DE VIDEOJUEGOS registrada con clave 528, grupo 054 con nivel 24
+2026-07-15 17:01:16	fila=1049	estado=OK	Materia ESCENARIOS DE VIDEOJUEGOS registrada con clave 528, grupo 055 con nivel 24
+2026-07-15 17:01:25	fila=1052	estado=OK	Materia ESCENARIOS DE VIDEOJUEGOS registrada con clave 528, grupo 056 con nivel 24
+2026-07-15 17:01:33	fila=1097	estado=OK	Materia SISTEMAS EMBEBIDOS registrada con clave 359, grupo 031 con nivel 35
+2026-07-15 17:01:42	fila=1098	estado=OK	Materia INVESTIGACION DE OPERACIONES registrada con clave 333, grupo 031 con nivel 35
+2026-07-15 17:01:51	fila=1099	estado=OK	Materia COMPORTAMIENTO ORGANIZACIONAL registrada con clave 363, grupo 031 con nivel 35
+2026-07-15 17:01:59	fila=1100	estado=OK	Materia CÓMPUTO EN LA NUBE registrada con clave 334, grupo 031 con nivel 35
+2026-07-15 17:02:08	fila=1101	estado=OK	Materia CRIPTOGRAFÍA registrada con clave 364, grupo 031 con nivel 35
+2026-07-15 17:02:17	fila=1102	estado=OK	Materia FUNDAMENTOS DE SEGURIDAD INFORMÁTICA registrada con clave 335, grupo 031 con nivel 35
+2026-07-15 17:02:26	fila=1103	estado=OK	Materia MINERIA DE DATOS registrada con clave 337, grupo 031 con nivel 35
+2026-07-15 17:02:34	fila=1104	estado=OK	Materia MICROPROCESADORES registrada con clave 358, grupo 031 con nivel 35
+2026-07-15 17:02:43	fila=1105	estado=OK	Materia TOPICOS DE TECNOLOGÍAS registrada con clave 361, grupo 031 con nivel 30
+2026-07-15 17:02:52	fila=1106	estado=OK	Materia INTRODUCCIÓN AL APRENDIZAJE AUTOMÁTICO registrada con clave 366, grupo 031 con nivel 35
+2026-07-15 17:03:01	fila=1107	estado=OK	Materia DESARROLLO WEB: TECNOLOGIAS SERVIDOR registrada con clave 357, grupo 031 con nivel 35
+2026-07-15 17:03:09	fila=1108	estado=OK	Materia COMPILADORES registrada con clave 336, grupo 031 con nivel 35
+2026-07-15 17:03:18	fila=1111	estado=OK	Materia MICROPROCESADORES registrada con clave 358, grupo 032 con nivel 35
+2026-07-15 17:03:27	fila=1112	estado=OK	Materia COMPORTAMIENTO ORGANIZACIONAL registrada con clave 363, grupo 032 con nivel 35
+2026-07-15 17:03:35	fila=1113	estado=OK	Materia FUNDAMENTOS DE SEGURIDAD INFORMÁTICA registrada con clave 335, grupo 032 con nivel 35
+2026-07-15 17:03:44	fila=1114	estado=OK	Materia MINERIA DE DATOS registrada con clave 337, grupo 032 con nivel 35
+2026-07-15 17:03:53	fila=1115	estado=OK	Materia COMPILADORES registrada con clave 336, grupo 032 con nivel 35
+2026-07-15 17:04:02	fila=1116	estado=OK	Materia SISTEMAS EMBEBIDOS registrada con clave 359, grupo 032 con nivel 35
+2026-07-15 17:04:10	fila=1117	estado=OK	Materia INVESTIGACION DE OPERACIONES registrada con clave 333, grupo 032 con nivel 35
+2026-07-15 17:04:19	fila=1118	estado=OK	Materia CÓMPUTO EN LA NUBE registrada con clave 334, grupo 032 con nivel 35
+2026-07-15 17:04:28	fila=1121	estado=OK	Materia COMPORTAMIENTO ORGANIZACIONAL registrada con clave 363, grupo 033 con nivel 30
+2026-07-15 17:04:36	fila=1122	estado=OK	Materia FUNDAMENTOS DE SEGURIDAD INFORMÁTICA registrada con clave 335, grupo 033 con nivel 35
+2026-07-15 17:04:45	fila=1123	estado=OK	Materia INVESTIGACION DE OPERACIONES registrada con clave 333, grupo 033 con nivel 35
+2026-07-15 17:04:54	fila=1124	estado=OK	Materia DESARROLLO WEB: TECNOLOGIAS SERVIDOR registrada con clave 357, grupo 033 con nivel 35
+2026-07-15 17:05:03	fila=1125	estado=OK	Materia CÓMPUTO EN LA NUBE registrada con clave 334, grupo 033 con nivel 30
+2026-07-15 17:05:11	fila=1126	estado=OK	Materia MINERIA DE DATOS registrada con clave 337, grupo 033 con nivel 30
+2026-07-15 17:05:20	fila=1152	estado=OK	Materia PROGRAMACIÓN DE SITIOS WEB registrada con clave 530, grupo 051 con nivel 24
+2026-07-15 17:05:29	fila=1154	estado=OK	Materia INTRODUCCION A EFECTOS VISUALES registrada con clave 532, grupo 051 con nivel 24
+2026-07-15 17:05:37	fila=1155	estado=OK	Materia OPTIMIZACIÓN DE VIDEOJUEGOS registrada con clave 535, grupo 051 con nivel 24
+2026-07-15 17:05:46	fila=1157	estado=OK	Materia GRAFICAS COMPUTACIONALES registrada con clave 534, grupo 051 con nivel 30
+2026-07-15 17:05:55	fila=1161	estado=OK	Materia LABORATORIO DE PROGRAMACION DE SITIOS WEB registrada con clave 531, grupo 051 con nivel 30
+2026-07-15 17:06:04	fila=1162	estado=OK	Materia PROCESAMIENTO DE IMÁGENES registrada con clave 529, grupo 051 con nivel 30
+2026-07-15 17:06:12	fila=1165	estado=OK	Materia ANIMACIÓN POR COMPUTADORA registrada con clave 560, grupo 051 con nivel 50
+2026-07-15 17:06:21	fila=1169	estado=OK	Materia ADMINISTRACION DE PROYECTOS MULTIMEDIA registrada con clave 533, grupo 052 con nivel 20
+2026-07-15 17:06:30	fila=1170	estado=OK	Materia GRAFICAS COMPUTACIONALES registrada con clave 534, grupo 052 con nivel 30
+2026-07-15 17:06:39	fila=1171	estado=OK	Materia PROCESAMIENTO DE IMÁGENES registrada con clave 529, grupo 052 con nivel 30
+2026-07-15 17:06:47	fila=1172	estado=OK	Materia INTRODUCCION A EFECTOS VISUALES registrada con clave 532, grupo 052 con nivel 24
+2026-07-15 17:06:56	fila=1174	estado=OK	Materia OPTIMIZACIÓN DE VIDEOJUEGOS registrada con clave 535, grupo 052 con nivel 24
+2026-07-15 17:07:05	fila=1175	estado=OK	Materia PROGRAMACIÓN DE SITIOS WEB registrada con clave 530, grupo 052 con nivel 24
+2026-07-15 17:07:13	fila=1176	estado=OK	Materia LABORATORIO DE PROGRAMACION DE SITIOS WEB registrada con clave 531, grupo 052 con nivel 30
+2026-07-15 17:07:22	fila=1180	estado=OK	Materia ADMINISTRACION DE PROYECTOS MULTIMEDIA registrada con clave 533, grupo 053 con nivel 30
+2026-07-15 17:07:31	fila=1181	estado=OK	Materia PROCESAMIENTO DE IMÁGENES registrada con clave 529, grupo 053 con nivel 30
+2026-07-15 17:07:40	fila=1182	estado=OK	Materia PRINCIPIOS DE LA ANIMACIÓN TRADICIONAL registrada con clave 561, grupo 053 con nivel 15
+2026-07-15 17:07:48	fila=1183	estado=OK	Materia LABORATORIO DE PROGRAMACION DE SITIOS WEB registrada con clave 531, grupo 053 con nivel 30
+2026-07-15 17:07:57	fila=1184	estado=OK	Materia INGENIERÍA DE SOFTWARE registrada con clave 562, grupo 053 con nivel 20
+2026-07-15 17:08:06	fila=1185	estado=OK	Materia INTRODUCCION A EFECTOS VISUALES registrada con clave 532, grupo 053 con nivel 24
+2026-07-15 17:08:14	fila=1186	estado=OK	Materia PROGRAMACIÓN DE SITIOS WEB registrada con clave 530, grupo 053 con nivel 24
+2026-07-15 17:08:23	fila=1189	estado=OK	Materia ADMINISTRACION DE PROYECTOS MULTIMEDIA registrada con clave 533, grupo 054 con nivel 20
+2026-07-15 17:08:32	fila=1190	estado=OK	Materia PROGRAMACIÓN DE SITIOS WEB registrada con clave 530, grupo 054 con nivel 24
+2026-07-15 17:08:41	fila=1191	estado=OK	Materia PROCESAMIENTO DE IMÁGENES registrada con clave 529, grupo 054 con nivel 30
+2026-07-15 17:08:49	fila=1192	estado=OK	Materia LABORATORIO DE PROGRAMACION DE SITIOS WEB registrada con clave 531, grupo 054 con nivel 30
+2026-07-15 17:08:58	fila=1195	estado=OK	Materia ADMINISTRACION DE PROYECTOS MULTIMEDIA registrada con clave 533, grupo 055 con nivel 30
+2026-07-15 17:09:07	fila=1196	estado=OK	Materia LABORATORIO DE PROGRAMACION DE SITIOS WEB registrada con clave 531, grupo 055 con nivel 30
+2026-07-15 17:09:15	fila=1243	estado=OK	Materia NUEVAS TECNOLOGÍAS registrada con clave 367, grupo 031 con nivel 30
+2026-07-15 17:09:24	fila=1244	estado=OK	Materia DESARROLLO WEB: TECNOLOGIAS CLIENTE registrada con clave 368, grupo 031 con nivel 30
+2026-07-15 17:09:33	fila=1245	estado=OK	Materia ANÁLISIS DE SISTEMAS registrada con clave 338, grupo 031 con nivel 40
+2026-07-15 17:09:42	fila=1246	estado=OK	Materia INVESTIGACIÓN Y DESARROLLO registrada con clave 339, grupo 031 con nivel 30
+2026-07-15 17:09:50	fila=1247	estado=OK	Materia INTRODUCCION AL APRENDIZAJE PROFUNDO registrada con clave 371, grupo 031 con nivel 30
+2026-07-15 17:09:59	fila=1248	estado=OK	Materia DESARROLLO DE SOFTWARE SEGURO registrada con clave 375, grupo 031 con nivel 30
+2026-07-15 17:10:08	fila=1253	estado=OK	Materia INVESTIGACIÓN Y DESARROLLO registrada con clave 339, grupo 032 con nivel 30
+2026-07-15 17:10:16	fila=1444	estado=OK	Materia ESTANCIA DE INVESTIGACIÓN registrada con clave 600, grupo 031 con nivel 35
+2026-07-15 17:11:48	fila=1146	estado=OK	Materia ANIMACION TRADICIONAL DE HUMANOS Y DE ANIMALES registrada con clave 125, grupo 050 con nivel 24
+2026-07-15 17:11:57	fila=1147	estado=OK	Materia GRAFICAS COMPUTACIONALES EN WEB registrada con clave 528, grupo 050 con nivel 20
+2026-07-15 17:12:06	fila=1150	estado=OK	Materia EFECTOS VISUALES II registrada con clave 126, grupo 051 con nivel 40
+2026-07-15 17:12:15	fila=1151	estado=OK	Materia PROGRAMACION ORIENTADA A LA INTERNET registrada con clave 530, grupo 051 con nivel 24
+2026-07-15 17:12:23	fila=1153	estado=OK	Materia PROGRAMACION DE SISTEMAS MOVILES registrada con clave 127, grupo 051 con nivel 50
+2026-07-15 17:12:32	fila=1156	estado=OK	Materia ANIMACION TRADICIONAL DE HUMANOS Y DE ANIMALES registrada con clave 125, grupo 051 con nivel 24
+2026-07-15 17:12:41	fila=1158	estado=OK	Materia GRAFICAS COMPUTACIONALES EN WEB registrada con clave 528, grupo 051 con nivel 50
+2026-07-15 17:12:50	fila=1159	estado=OK	Materia ACTUACION Y DIRECCION PARA ANIMACION registrada con clave 124, grupo 051 con nivel 50
+2026-07-15 17:12:58	fila=1160	estado=OK	Materia OPTIMIZACION DE VIDEOJUEGOS registrada con clave 531, grupo 051 con nivel 24
+2026-07-15 17:13:07	fila=1163	estado=OK	Materia ADMINISTRACION DE PROYECTOS registrada con clave 532, grupo 051 con nivel 50
+2026-07-15 17:13:16	fila=1164	estado=OK	Materia BASE DE DATOS MULTIMEDIA registrada con clave 529, grupo 051 con nivel 24
+2026-07-15 17:13:25	fila=1166	estado=OK	Materia PROGRAMACION WEB DE CAPA INTERMEDIA registrada con clave 533, grupo 051 con nivel 35
+2026-07-15 17:13:33	fila=1173	estado=OK	Materia GRAFICAS COMPUTACIONALES EN WEB registrada con clave 528, grupo 052 con nivel 50
+2026-07-15 17:13:42	fila=1177	estado=OK	Materia PROGRAMACION ORIENTADA A LA INTERNET registrada con clave 530, grupo 052 con nivel 24
+2026-07-15 17:13:51	fila=1239	estado=OK	Materia SEMINARIO DE COMPUTACION registrada con clave 333, grupo 030 con nivel 5
+2026-07-15 17:13:59	fila=1240	estado=OK	Materia ESTIMACION DE PROYECTOS DE SOFTW registrada con clave 159, grupo 030 con nivel 10
+2026-07-15 17:14:08	fila=1251	estado=OK	Materia COMPORTAMIENTO ORGANIZACIONAL registrada con clave 336, grupo 032 con nivel 20
+2026-07-15 17:14:17	fila=1252	estado=OK	Materia ESTIMACION DE PROYECTOS DE SOFTW registrada con clave 159, grupo 032 con nivel 10
+2026-07-15 17:14:25	fila=1254	estado=OK	Materia PROYECTOS DE SOFTWARE ENFOCADOS registrada con clave 158, grupo 032 con nivel 20
+2026-07-15 17:14:34	fila=1255	estado=OK	Materia SEMINARIO DE COMPUTACION registrada con clave 333, grupo 032 con nivel 5
+2026-07-15 17:14:43	fila=1256	estado=OK	Materia ESTANDARES Y PROTOCOLOS DE CONMU registrada con clave 157, grupo 032 con nivel 20
+2026-07-15 17:14:52	fila=1257	estado=OK	Materia SEGURIDAD AVANZADA EN TECNOLOGIA registrada con clave 160, grupo 032 con nivel 20
+2026-07-15 17:15:00	fila=1260	estado=OK	Materia SEMINARIO DE COMPUTACION registrada con clave 333, grupo 034 con nivel 30
+2026-07-15 17:15:09	fila=1275	estado=OK	Materia DISEÑO DE VIDEOJUEGOS EN LINEA registrada con clave 538, grupo 051 con nivel 50
+2026-07-15 17:15:18	fila=1276	estado=OK	Materia ADMINISTRACION DE SERVIDORES registrada con clave 131, grupo 051 con nivel 40
+2026-07-15 17:15:26	fila=1277	estado=OK	Materia ANIMACION TRADICIONAL DE ESCENARIOS registrada con clave 129, grupo 051 con nivel 24
+2026-07-15 17:15:35	fila=1280	estado=OK	Materia PROCESAMIENTO DE IMAGENES registrada con clave 537, grupo 052 con nivel 50
+2026-07-15 17:15:44	fila=1281	estado=OK	Materia DISEÑO DE VIDEOJUEGOS EN LINEA registrada con clave 538, grupo 052 con nivel 50
+2026-07-15 17:15:53	fila=1282	estado=OK	Materia ANIMACION TRADICIONAL DE ESCENARIOS registrada con clave 129, grupo 052 con nivel 24
+2026-07-15 17:16:01	fila=1283	estado=OK	Materia MERCADOTECNIA registrada con clave 539, grupo 052 con nivel 50
+2026-07-15 17:16:10	fila=1284	estado=OK	Materia REALIDAD VIRTUAL registrada con clave 535, grupo 052 con nivel 40
+2026-07-15 17:16:19	fila=1285	estado=OK	Materia PROGRAMACION WEB II registrada con clave 536, grupo 052 con nivel 24
+2026-07-15 17:16:27	fila=1286	estado=OK	Materia ESQUELETOS DE PERSONAJES registrada con clave 128, grupo 052 con nivel 50
+2026-07-15 17:16:36	fila=1289	estado=OK	Materia PROGRAMACION WEB II registrada con clave 536, grupo 053 con nivel 24
+2026-07-15 17:16:45	fila=1290	estado=OK	Materia REALIDAD VIRTUAL registrada con clave 535, grupo 053 con nivel 40
+2026-07-15 17:16:54	fila=1291	estado=OK	Materia PROCESAMIENTO DE IMAGENES registrada con clave 537, grupo 053 con nivel 50
+2026-07-15 17:17:02	fila=1292	estado=OK	Materia DISEÑO DE VIDEOJUEGOS EN LINEA registrada con clave 538, grupo 053 con nivel 50
+2026-07-15 17:17:11	fila=1293	estado=OK	Materia ESQUELETOS DE PERSONAJES registrada con clave 128, grupo 053 con nivel 50
+2026-07-15 17:17:20	fila=1296	estado=OK	Materia PROGRAMACION WEB II registrada con clave 536, grupo 054 con nivel 24
+2026-07-15 17:17:28	fila=1297	estado=OK	Materia REALIDAD VIRTUAL registrada con clave 535, grupo 054 con nivel 40
+2026-07-15 17:17:37	fila=1298	estado=OK	Materia DISEÑO DE VIDEOJUEGOS EN LINEA registrada con clave 538, grupo 054 con nivel 50
+2026-07-15 17:17:46	fila=1299	estado=OK	Materia PROCESAMIENTO DE IMAGENES registrada con clave 537, grupo 054 con nivel 30
+2026-07-15 17:17:55	fila=1307	estado=OK	Materia INGENIERIA SOCIAL registrada con clave 254, grupo 061 con nivel 40
+2026-07-15 17:18:03	fila=1325	estado=OK	Materia ESTRUCTURA Y EVOLUCION ESTELAR registrada con clave 443, grupo 020 con nivel 20
+2026-07-15 17:18:12	fila=1348	estado=OK	Materia SEMINARIO DE ANALISIS EMPRESARIA registrada con clave 163, grupo 031 con nivel 40
+2026-07-15 17:18:21	fila=1349	estado=OK	Materia ADMINISTRACION DE PROYECTOS DE S registrada con clave 338, grupo 031 con nivel 40
+2026-07-15 17:18:29	fila=1350	estado=OK	Materia MODELOS DE NEGOCIO registrada con clave 165, grupo 031 con nivel 40
+2026-07-15 17:18:38	fila=1351	estado=OK	Materia NUEVAS TECNOLOGIAS registrada con clave 162, grupo 031 con nivel 30
+2026-07-15 17:18:47	fila=1352	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 031 con nivel 26
+2026-07-15 17:18:55	fila=1353	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROF registrada con clave 340, grupo 031 con nivel 25
+2026-07-15 17:19:04	fila=1354	estado=OK	Materia SEMINARIO DE EGRESO registrada con clave 339, grupo 031 con nivel 30
+2026-07-15 17:19:12	fila=1357	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 032 con nivel 26
+2026-07-15 17:19:21	fila=1358	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROF registrada con clave 340, grupo 032 con nivel 25
+2026-07-15 17:19:30	fila=1359	estado=OK	Materia SEMINARIO DE EGRESO registrada con clave 339, grupo 032 con nivel 20
+2026-07-15 17:19:38	fila=1362	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROF registrada con clave 340, grupo 033 con nivel 20
+2026-07-15 17:19:47	fila=1375	estado=OK	Materia ESTANCIA DE INVESTIGACION registrada con clave 113, grupo 042 con nivel 25
+2026-07-15 17:19:56	fila=1376	estado=OK	Materia ADMINISTRACION DEL RIESGO EMPRESARIAL APLICADA registrada con clave A42, grupo 042 con nivel 25
+2026-07-15 17:20:04	fila=1377	estado=OK	Materia TEORIA DEL RIESGO registrada con clave A40, grupo 042 con nivel 25
+2026-07-15 17:20:13	fila=1378	estado=OK	Materia ADMINISTRACION ACTUARIAL registrada con clave A41, grupo 042 con nivel 30
+2026-07-15 17:20:21	fila=1381	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 051 con nivel 37
+2026-07-15 17:20:30	fila=1382	estado=OK	Materia PROYECCION PERSONAL Y DE PRODUCTOS registrada con clave 541, grupo 051 con nivel 50
+2026-07-15 17:20:39	fila=1383	estado=OK	Materia POSTPRODUCCION registrada con clave 132, grupo 051 con nivel 35
+2026-07-15 17:20:47	fila=1384	estado=OK	Materia INGENIERIA DE SOFTWARE registrada con clave 133, grupo 051 con nivel 50
+2026-07-15 17:20:56	fila=1387	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 052 con nivel 37
+2026-07-15 17:21:05	fila=1388	estado=OK	Materia PROYECCION PERSONAL Y DE PRODUCTOS registrada con clave 541, grupo 052 con nivel 50
+2026-07-15 17:21:13	fila=1389	estado=OK	Materia POSTPRODUCCION registrada con clave 132, grupo 052 con nivel 35
+2026-07-15 17:21:22	fila=1392	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 053 con nivel 37
+2026-07-15 17:21:31	fila=1393	estado=OK	Materia PROYECCION PERSONAL Y DE PRODUCTOS registrada con clave 541, grupo 053 con nivel 50
+2026-07-15 17:21:39	fila=1394	estado=OK	Materia POSTPRODUCCION registrada con clave 132, grupo 053 con nivel 35
+2026-07-15 17:21:48	fila=1397	estado=OK	Materia POSTPRODUCCION registrada con clave 132, grupo 054 con nivel 35
+2026-07-15 17:21:57	fila=1398	estado=OK	Materia SERVICIO SOCIAL registrada con clave 930, grupo 054 con nivel 37
+2026-07-15 17:22:05	fila=1399	estado=OK	Materia PROYECCION PERSONAL Y DE PRODUCTOS registrada con clave 541, grupo 054 con nivel 40
+2026-07-15 17:22:14	fila=1402	estado=OK	Materia POSTPRODUCCION registrada con clave 132, grupo 055 con nivel 35
+2026-07-15 17:22:23	fila=1406	estado=OK	Materia SEGURIDAD EN REDES DE VOZ SOBRE IP registrada con clave 261, grupo 061 con nivel 25
+2026-07-15 17:22:31	fila=1409	estado=OK	Materia ESTRATEGIAS DE SEGURIDAD DE LA INFORMACION registrada con clave 257, grupo 061 con nivel 20
+2026-07-15 17:22:40	fila=1410	estado=OK	Materia COMPUTO FORENSE registrada con clave 232, grupo 061 con nivel 40
+2026-07-15 17:22:49	fila=1411	estado=OK	Materia MODELO DE NEGOCIOS registrada con clave 235, grupo 061 con nivel 45
+2026-07-15 17:22:57	fila=1414	estado=OK	Materia COMPUTO FORENSE PARA ABOGADOS registrada con clave 255, grupo 061 con nivel 40
+2026-07-15 17:23:06	fila=1417	estado=OK	Materia GESTION DE INCIDENTES DE SEGURIDAD INFORMATICA registrada con clave 234, grupo 061 con nivel 45
+2026-07-15 17:23:14	fila=1418	estado=OK	Materia CONTINUIDAD DE NEGOCIO Y RECUPERACION DE DESASTRES registrada con clave 233, grupo 061 con nivel 45
+2026-07-15 17:23:23	fila=1421	estado=OK	Materia TRANSFORMACION DIGITAL registrada con clave 239, grupo 061 con nivel 30
+2026-07-15 17:23:32	fila=1422	estado=OK	Materia PROGRAMA DE AMENAZAS INTERNAS registrada con clave 238, grupo 061 con nivel 30
+2026-07-15 17:23:40	fila=1423	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROFESIONAL registrada con clave 340, grupo 061 con nivel 30
+2026-07-15 17:23:49	fila=1424	estado=OK	Materia ADMINISTRACION DE AMENAZAS OPERATIVAS registrada con clave 236, grupo 061 con nivel 30
+2026-07-15 17:23:58	fila=1425	estado=OK	Materia SEMINARIO DE EGRESO registrada con clave 339, grupo 061 con nivel 25
+2026-07-15 17:24:06	fila=1426	estado=OK	Materia ADMINISTRACION DE DEPENDENCIAS EXTERNAS registrada con clave 237, grupo 061 con nivel 30
+2026-07-15 17:24:15	fila=1429	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROFESIONAL registrada con clave 340, grupo 062 con nivel 15
+2026-07-15 17:24:24	fila=1432	estado=OK	Materia SEMINARIO PARA EL DESEMPEÑO PROFESIONAL registrada con clave 340, grupo 063 con nivel 20
+2026-07-15 17:24:32	fila=1435	estado=OK	Materia SEMINARIO DE INVESTIGACION registrada con clave 461, grupo 020 con nivel 15
+2026-07-15 17:24:41	fila=1450	estado=OK	Materia ESTANCIA DE INVESTIGACION registrada con clave 600, grupo 061 con nivel 30
