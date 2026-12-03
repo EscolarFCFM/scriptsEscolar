@@ -1,0 +1,68 @@
+def moviendo_siase(matricula):
+
+    ventana = tk.Tk()
+    ventana.withdraw()  # Oculta la ventana
+    
+    imagenes_a_esperar = [r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Lcc.png',
+                          r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Actuaria.png',
+                          r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Fisica.png',
+                          r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Lmad.png',
+                          r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Lsti.png',
+                          r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Matematicas.png'
+    
+    ]
+    intentos_maximos = 8
+
+    #messagebox.showinfo("Aviso","Preparate...")
+    pyautogui.PAUSE=1.5
+    pyautogui.click(pyautogui.locateCenterOnScreen(r"C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Reportes.png"))
+    pyautogui.move(0,20)
+    pyautogui.move(300,0)
+    pyautogui.move(300,0)
+    pyautogui.click()
+    pyautogui.typewrite(matricula)
+    pyautogui.press("enter")
+    pyautogui.click(pyautogui.locateCenterOnScreen(r"C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Seleccione.png"))
+    intentos = 0
+    while intentos < intentos_maximos:
+        for imagen_a_esperar in imagenes_a_esperar:
+            if pyautogui.locateOnScreen(imagen_a_esperar) is not None:
+                imagen_encontrada = imagen_a_esperar
+                break
+        if imagen_encontrada:
+            # Al menos una imagen deseada fue encontrada
+            print(f"La imagen {imagen_encontrada} apareció.")
+            pyautogui.click(pyautogui.locateCenterOnScreen(imagen_encontrada))
+            pyautogui.press("enter")
+            break
+        intentos += 1
+        
+
+
+    pyautogui.press("enter")
+    pyautogui.press("enter")
+    
+    pyautogui.moveTo(480,490,1)
+    pyautogui.click()
+    with pyautogui.hold("ctrl"):
+        pyautogui.press("a")
+        pyautogui.press("c")
+    kardex = ventana.clipboard_get()
+
+    
+    with open("proceso.txt", "w", encoding="utf8") as f:
+        f.writelines(kardex)
+    with open("proceso.txt", "r", encoding="utf8") as f:
+        print("entró leer proceso")
+        print("Iniciando...")
+    valor = semestre_baja(filename)
+    
+    pyautogui.moveTo(pyautogui.locateCenterOnScreen(r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Salir.png'))
+    pyautogui.click()
+    pyautogui.moveTo(pyautogui.locateCenterOnScreen(r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Cancelar.png'))
+    pyautogui.click()
+    pyautogui.moveTo(pyautogui.locateCenterOnScreen(r'C:\Users\DELL\Desktop\SS\Programas SS Dic 2022 - Mayo 2023\Fuera de Programa\Imagenes Programa\Salir.png'))
+    pyautogui.click()
+
+    
+    return valor
